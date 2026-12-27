@@ -1,0 +1,14 @@
+Volatility 2.6 - netscan Plugin Output
+==========================================================================
+
+Offset     Proto  Local Address          Foreign Address     State        PID   Owner
+---------- ------ ---------------------- ------------------- ------------ ----- ---------------
+0x1a3c2f80 TCP    0.0.0.0:135            0.0.0.0:0           LISTENING     868  svchost.exe
+0x1a5d3000 TCP    0.0.0.0:445            0.0.0.0:0           LISTENING     4    System
+0x1b2e9000 TCP    0.0.0.0:1025           0.0.0.0:0           LISTENING     868  svchost.exe
+0x1b2e9a80 TCP    192.168.56.105:49152   192.168.56.101:4444 ESTABLISHED  1812  svch0st.exe
+0x1b4a2000 UDP    0.0.0.0:500            *:*                              700   lsass.exe
+0x1b5c3000 UDP    127.0.0.1:1900         *:*                             1020   svchost.exe
+
+*** Active C2 connection detected: 192.168.56.105:49152 -> 192.168.56.101:4444 ***
+    Process: svch0st.exe (PID 1812)

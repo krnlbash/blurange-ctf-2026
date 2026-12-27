@@ -1,0 +1,16 @@
+Registry Hive Dump -- HKCU\Software\Microsoft\Internet Explorer\Extensions\
+==========================================================================
+
+Key: HKCU\Software\Microsoft\Internet Explorer\Extensions\{A1F9-3B2C-5D8E}
+  Name    : DataStore
+  Type    : REG_BINARY
+  Hex     : 46 4c 41 47 7b 6e 69 63 65 5f 74 72 79 5f 62 75 74 5f 6e 6f 7d 
+Key: HKCU\Software\Microsoft\Internet Explorer\Extensions\{B4E2-9C7D-6E3F} [cite: 6]
+  Name    : DataStore [cite: 7]
+  Type    : REG_BINARY
+  Data    : 51 6d 73 64 56 6c 4a 68 62 6d 64 6c 47 7a 46 74 4d 7a 6d 77 63 6e 6c 66 5a 44 42 74 63 46 38 30 63 6e 51 78 5a 6a 52 6a 64 44 56 66 63 6a 4e 32 4d 7a 52 73 58 7a 52 73 62 48 30 3d
+
+Key: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run [cite: 6]
+  Name    : WindowsSecurityHealth
+  Data    : "C:\Users\victim\Downloads\crack.exe --silent" (RECON: This process crashed at 03:32:15)
+

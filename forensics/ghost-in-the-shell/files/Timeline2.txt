@@ -1,0 +1,7 @@
+System Activity Timeline
+==========================================================================
+2024-11-13 03:32:05      User 'victim' downloaded: C:\Users\victim\Downloads\crack.exe
+2024-11-13 03:32:09      crack.exe EXECUTED (PID 1520)
+2024-11-13 03:32:15      CRITICAL ERROR: crack.exe (PID 1520) terminated unexpectedly.
+2024-11-13 03:38:02      File CREATED: C:\Users\victim\Downloads\patch.exe 
+2024-11-13 03:39:01      svch0st.exe EXECUTED (PID 1812) [cite: 11]

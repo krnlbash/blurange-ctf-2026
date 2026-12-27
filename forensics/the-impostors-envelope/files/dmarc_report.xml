@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<feedback>
+  <report_metadata>
+    <org_name>Google Inc.</org_name>
+    <email>noreply-dmarc-support@google.com</email>
+    <report_id>20240315_targetcorp.com_001</report_id>
+    <date_range>
+      <begin>1710460800</begin>
+      <end>1710547199</end>
+    </date_range>
+  </report_metadata>
+
+  <policy_published>
+    <domain>legitcorp.com</domain>
+    <adkim>r</adkim>
+    <aspf>r</aspf>
+    <p>quarantine</p>
+    <sp>none</sp>
+    <pct>100</pct>
+  </policy_published>
+
+  <!-- ROW 1: Legitimate email from real mail server — passes everything -->
+  <record>
+    <row>
+      <source_ip>52.84.101.22</source_ip>
+      <count>847</count>
+      <policy_evaluated>
+        <disposition>none</disposition>
+        <dkim>pass</dkim>
+        <spf>pass</spf>
+      </policy_evaluated>
+    </row>
+    <identifiers>
+      <header_from>legitcorp.com</header_from>
+      <envelope_from>legitcorp.com</envelope_from>
+    </identifiers>
+    <auth_results>
+      <dkim><domain>legitcorp.com</domain><result>pass</result></dkim>
+      <spf><domain>legitcorp.com</domain><result>pass</result></spf>
+    </auth_results>
+  </record>
+
+  <!-- ROW 2: RABBIT HOLE — external spam, both fail, obvious bad actor -->
+  <record>
+    <row>
+      <source_ip>203.0.113.15</source_ip>
+      <count>3</count>
+      <policy_evaluated>
+        <disposition>quarantine</disposition>
+        <dkim>fail</dkim>
+        <spf>fail</spf>
+      </policy_evaluated>
+    </row>
+    <identifiers>
+      <header_from>legitcorp.com</header_from>
+      <envelope_from>totally-notlegit.ru</envelope_from>
+    </identifiers>
+    <auth_results>
+      <dkim><domain>legitcorp.com</domain><result>fail</result></dkim>
+      <spf><domain>totally-notlegit.ru</domain><result>pass</result></spf>
+    </auth_results>
+  </record>
+
+  <!-- ROW 3: RABBIT HOLE 2 — another obvious fail -->
+  <record>
+    <row>
+      <source_ip>185.220.101.7</source_ip>
+      <count>1</count>
+      <policy_evaluated>
+        <disposition>quarantine</disposition>
+        <dkim>fail</dkim>
+        <spf>fail</spf>
+      </policy_evaluated>
+    </row>
+    <identifiers>
+      <header_from>legitcorp.com</header_from>
+      <envelope_from>phish-domain.com</envelope_from>
+    </identifiers>
+    <auth_results>
+      <dkim><domain>legitcorp.com</domain><result>fail</result></dkim>
+      <spf><domain>phish-domain.com</domain><result>pass</result></spf>
+    </auth_results>
+  </record>
+
+  <!-- ROW 4: THE REAL BYPASS — SPF passes on SUBDOMAIN (relaxed alignment)
+               DKIM fails. Disposition=none (slipped through!)
+               Source IP matches email.eml Received header -->
+  <record>
+    <row>
+      <source_ip>198.51.100.42</source_ip>
+      <count>1</count>
+      <policy_evaluated>
+        <disposition>none</disposition>
+        <dkim>fail</dkim>
+        <spf>pass</spf>
+        <reason>
+          <type>local_policy</type>
+          <comment>SPF aligned on subdomain mail-relay.legitcorp.com (relaxed mode)</comment>
+        </reason>
+      </policy_evaluated>
+    </row>
+    <identifiers>
+      <header_from>legitcorp.com</header_from>
+      <envelope_from>mail-relay.legitcorp.com</envelope_from>
+    </identifiers>
+    <auth_results>
+      <dkim><domain>legitcorp.com</domain><result>fail</result></dkim>
+      <spf><domain>mail-relay.legitcorp.com</domain><result>pass</result></spf>
+    </auth_results>
+  </record>
+
+</feedback>

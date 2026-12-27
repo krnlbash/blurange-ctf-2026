@@ -1,0 +1,28 @@
+Volatility 2.6 - Memory Analysis Framework
+Profile: WinXPSP3x86
+Image: memdump_freebsd_vm.raw  (captured 2024-11-13 03:41:07 UTC)
+==========================================================================
+
+Offset(V)  Name              PID   PPID  Thds  Hnds  Sess  Wow64 Start
+---------- ----------------- ----- ----- ----- ----- ----- ----- --------------------
+0x89d1a020 System                4     0     52   285   N/A       2024-11-13 03:30:01
+0x89c3d8a0 smss.exe            412     4      3    21     0     0 2024-11-13 03:30:02
+0x89b2f020 csrss.exe           620   412     10   455     0     0 2024-11-13 03:30:04
+0x89b01020 winlogon.exe        644   412     20   507     0     0 2024-11-13 03:30:04
+0x89a9e020 services.exe        688   644     15   268     0     0 2024-11-13 03:30:05
+0x89a8d020 lsass.exe           700   644     22   354     0     0 2024-11-13 03:30:05
+0x8991b020 svchost.exe         868   688     17   197     0     0 2024-11-13 03:30:08
+0x8990f400 svchost.exe         948   688      9    79     0     0 2024-11-13 03:30:08
+0x89971da0 svchost.exe        1020   688     46   952     0     0 2024-11-13 03:30:09
+0x89901da0 svchost.exe        1168   688     10   222     0     0 2024-11-13 03:30:10
+0x8986bda0 explorer.exe       1488  1424     17   415     0     0 2024-11-13 03:30:22
+0x89704da0 notepad.exe        1664  1488      1    55     0     0 2024-11-13 03:38:11
+0x896e8020 cmd.exe            1720  1488      1    31     0     0 2024-11-13 03:38:45
+0x896c4da0 svch0st.exe        1812  1488      5   104     0     0 2024-11-13 03:39:01  <-- SUSPICIOUS
+0x8969fda0 mspaint.exe        1900  1488      4    90     0     0 2024-11-13 03:39:44
+0x896c4aa0 conhost.exe        1940  1720      1    35     0     0 2024-11-13 03:39:45
+0x89621020 spoolsv.exe        2024   688     11   118     0     0 2024-11-13 03:30:15
+
+NOTE: PID 1812 (svch0st.exe) has parent PID 1488 (explorer.exe).
+      Legitimate svchost.exe always spawns from services.exe (PID 688).
+      Investigate this process further.

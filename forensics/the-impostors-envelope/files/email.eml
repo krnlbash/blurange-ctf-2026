@@ -1,0 +1,47 @@
+Return-Path: <ceo@mail-relay.legitcorp.com>
+Received: from mail-relay.legitcorp.com (mail-relay.legitcorp.com [198.51.100.42])
+        by mx.targetcorp.com (Postfix) with ESMTP id 4A3B2C1D
+        for <cfo@targetcorp.com>; Fri, 15 Mar 2024 09:14:22 +0000 (UTC)
+Received: from smtp.legitcorp.com (smtp.legitcorp.com [10.0.0.1])
+        by mail-relay.legitcorp.com with ESMTP id X9K2M1P
+        Fri, 15 Mar 2024 09:14:19 +0000
+DKIM-Signature: v=1; a=rsa-sha256; d=mail-relay.legitcorp.com; s=default;
+        h=from:to:subject:date; bh=abc123INVALID==; b=INVALIDSIGNATURE
+Authentication-Results: mx.targetcorp.com;
+        dkim=fail (signature verification failed) header.d=legitcorp.com;
+        spf=pass (domain of mail-relay.legitcorp.com designates 198.51.100.42 as permitted sender)
+        smtp.mailfrom=ceo@mail-relay.legitcorp.com;
+        dmarc=fail (p=quarantine; dis=none) header.from=legitcorp.com
+From: "James Mitchell - CEO" <ceo@legitcorp.com>
+To: cfo@targetcorp.com
+Subject: =?UTF-8?B?VVJHRU5UOiBXaXJlIFRyYW5zZmVyIFJlcXVpcmVk?=
+Date: Fri, 15 Mar 2024 09:14:18 +0000
+Message-ID: <20240315091418.A1B2C3@mail-relay.legitcorp.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_Boundary_XK29"
+X-Mailer: Microsoft Outlook 16.0
+X-Priority: 1 (Highest)
+
+------=_Part_Boundary_XK29
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><body>
+<p>Hi Sarah,</p>
+<p>I need you to process an urgent wire transfer of $47,500 to our new vendor.
+Please review the attached authorization document and process immediately.</p>
+<p>This is time-sensitive — board approval has already been obtained.</p>
+<p>For verification details click here:
+<a href="http://click-track.legitcorp-alerts.com/r?id=AAABBBCCC">Vendor Authorization Portal</a></p>
+<p>Regards,<br>James Mitchell<br>Chief Executive Officer<br>LegitCorp Inc.</p>
+</body></html>
+
+------=_Part_Boundary_XK29
+Content-Type: application/octet-stream; name="Authorization_Form.txt"
+Content-Disposition: attachment; filename="Authorization_Form.txt"
+Content-Transfer-Encoding: base64
+
+UGxlYXNlIG9wZW4gdGhpcyBmaWxlIGluIE1pY3Jvc29mdCBXb3JkIHRvIHZpZXcgdGhlIGF1
+dGhvcml6YXRpb24gZm9ybS4gTWFjcm9zIG11c3QgYmUgZW5hYmxlZC4=
+
+------=_Part_Boundary_XK29--

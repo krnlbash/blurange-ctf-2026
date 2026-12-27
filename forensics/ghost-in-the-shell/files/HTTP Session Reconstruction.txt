@@ -1,0 +1,16 @@
+HTTP Session Reconstruction -- network_capture.pcap
+==========================================================================
+
+--- Stream 1 [2024-11-13 03:32:10 UTC] ---
+SRC: 192.168.56.105:49140  DST: 104.21.34.11:80
+[C->S] GET /verify_license.php?id=88231-XA
+[S->C] 200 OK
+       Content: {"status": "active", "key": "FLG{NOT_THIS_ONE_CHIEF}"}
+NOTE: This is a decoy stream from a cracked software check.
+
+--- Stream 2 [2024-11-13 03:39:03 UTC] ---
+SRC: 192.168.56.105:49152  DST: 192.168.56.101:4444
+[C->S] BEACON GHOST/2.0
+       Host: 192.168.56.101:4444
+       X-Session-ID: B4E2-9C7D-6E3F
+       X-Victim-ID: VICTIM-PC\victim

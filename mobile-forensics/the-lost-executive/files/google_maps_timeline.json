@@ -1,0 +1,57 @@
+{
+  "timelineData": [
+    {
+      "timestamp": "2026-05-06T08:45:00Z",
+      "latitude": 37.3382,
+      "longitude": -121.8863,
+      "location_name": "San Jose, CA - Home Location",
+      "accuracy": 25,
+      "activity_type": "IN_VEHICLE"
+    },
+    {
+      "timestamp": "2026-05-06T09:15:00Z",
+      "latitude": 37.4419,
+      "longitude": -122.1430,
+      "location_name": "Palo Alto, CA - Office Building",
+      "accuracy": 15,
+      "activity_type": "WALKING"
+    },
+    {
+      "timestamp": "2026-05-06T10:30:00Z",
+      "latitude": 37.4419,
+      "longitude": -122.1430,
+      "location_name": "Palo Alto, CA - Office Building",
+      "accuracy": 12,
+      "activity_type": "STATIONARY"
+    },
+    {
+      "timestamp": "2026-05-06T12:45:00Z",
+      "latitude": 37.5740,
+      "longitude": -122.2830,
+      "location_name": "Mountain View, CA - Restaurant District",
+      "accuracy": 20,
+      "activity_type": "IN_VEHICLE"
+    },
+    {
+      "timestamp": "2026-05-06T14:00:00Z",
+      "latitude": 37.7900,
+      "longitude": -122.3900,
+      "location_name": "San Francisco, CA - Highway 101",
+      "accuracy": 30,
+      "activity_type": "IN_VEHICLE"
+    },
+    {
+      "timestamp": "2026-05-06T14:30:00Z",
+      "latitude": 37.7749,
+      "longitude": -122.4194,
+      "location_name": "Microsoft Reactor San Francisco",
+      "address": "110 Market Street, San Francisco, CA 94103",
+      "accuracy": 8,
+      "activity_type": "WALKING",
+      "confidence": "HIGH"
+    }
+  ],
+  "lastUpdated": "2026-05-06T15:15:00Z",
+  "deviceId": "D-8372-XJ9K",
+  "exportFormat": "Google Maps Timeline Export v2.1"
+}

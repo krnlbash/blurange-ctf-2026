@@ -1,0 +1,119 @@
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║          A R A S A K A   C O R P O R A T I O N                             ║
+║          SECURITY OPERATIONS CENTER — BLACKWALL-WEST SUBNET                ║
+║          INCIDENT REPORT // CLASSIFICATION: OMEGA-RED                      ║
+║          DATE: 2077-03-14  //  CASE ID: ARK-SOC-2077-0314                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+TO:      Junior Analyst — Threat Investigation Unit
+FROM:    Director Hajime Kuroda, CISO, Arasaka Night City Division
+SUBJECT: BLACKWALL-WEST Intrusion — Netrunner Activity Confirmed
+
+────────────────────────────────────────────────────────────────────────────────
+SITUATION BRIEF
+────────────────────────────────────────────────────────────────────────────────
+
+At 03:17 NCT on 2077-03-14, anomalous traffic patterns were detected on the
+BLACKWALL-WEST internal subnet. Primary sysadmin Takemura_s reported losing
+interactive access to arasaka-db02.blackwall at 04:52 NCT. By 05:30 NCT,
+automated integrity checks flagged unauthorized modifications to privileged
+system configurations on the same host.
+
+Preliminary forensics indicates an external Netrunner penetrated the perimeter
+via the public-facing relay node (corps-relay03.blackwall) and proceeded to
+move laterally through the internal network before escalating privileges on
+our most sensitive database host.
+
+The intrusion has been contained as of 06:10 NCT. The attacker appears to have
+ghosted the ICE before a full trace could be completed.
+
+────────────────────────────────────────────────────────────────────────────────
+YOUR MISSION
+────────────────────────────────────────────────────────────────────────────────
+
+You have been handed the following log artifacts pulled from affected systems
+before access was lost. Your job is to reconstruct the attacker's full kill
+chain — from first contact to privilege escalation.
+
+The evidence is layered. Each artifact you crack will reveal the key to
+unlocking the next. Work the chain.
+
+  FILE 1 — auth_spray.log         [PROVIDED FREELY]
+            Raw SSH authentication log from corps-relay03.blackwall
+            Start here. Find the attacker. Find the identity they carried.
+
+  FILE 2 — lateral_move.json.xor  [LOCKED — XOR ENCRYPTED]
+            SIEM export covering movement between hosts.
+            Unlock key: derive it from what you found in File 1.
+
+  FILE 3 — persistence.tar.xor    [LOCKED — XOR ENCRYPTED]
+            Contains cron dump + bash history from arasaka-db02.blackwall.
+            Unlock key: derive it from what you found in File 2.
+
+  FILE 4 — privesc.tar.xor        [LOCKED — XOR ENCRYPTED]
+            Contains SIEM JSON + sudoers diff + SUID scan from arasaka-db02.
+            Unlock key: derive it from what you found in File 3.
+
+────────────────────────────────────────────────────────────────────────────────
+KEY DERIVATION METHOD
+────────────────────────────────────────────────────────────────────────────────
+
+Each locked file is XOR-encrypted. The key for each file is derived from the
+answer to the previous stage using the following method:
+
+  key = MD5(answer)[:8]
+
+Write your own decryptor or use any XOR tool of your choice. The method is
+standard repeating-key XOR. The key is always 4 bytes (8 hex characters).
+
+  Python one-liner:
+  key = bytes.fromhex('<your_key>')
+  data = open('<file.xor>','rb').read()
+  open('<output>','wb').write(bytes([b ^ key[i%4] for i,b in enumerate(data)]))
+
+────────────────────────────────────────────────────────────────────────────────
+FLAGS
+────────────────────────────────────────────────────────────────────────────────
+
+All flags follow the format:   BlueRange{value_here}
+
+The value inside the braces is what you submit. It is also what feeds the
+next derivation. You will know when you have found it.
+  FLAG 1 — Discoverable in auth_spray.log
+  FLAG 2 — Discoverable in lateral_move.json  (after decryption)
+  FLAG 3 — Discoverable in persistence files  (after decryption)
+  FLAG 4 — Discoverable in privesc files      (after decryption) — FINAL FLAG
+
+────────────────────────────────────────────────────────────────────────────────
+⚠  GHOST SIGNAL — BONUS OBJECTIVE
+────────────────────────────────────────────────────────────────────────────────
+
+Our deep-packet ICE picked up something else during collection. The Netrunner
+left a calling card; three fragments, scattered across the artifacts in the
+order you will encounter them.
+
+Each fragment is a single byte value.
+Collect all three. That gives you the value for:
+
+  BONUS FLAG — BlueRange{???_but_not_forgotten}
+
+The fragments are subtle. They will not announce themselves.
+────────────────────────────────────────────────────────────────────────────────
+ANALYST NOTES
+────────────────────────────────────────────────────────────────────────────────
+
+- Do not chase ghosts that aren't there.
+
+- The Netrunner was careful but not perfect.
+
+- Arasaka is watching your work. Don't embarrass us.
+
+                                        — Director Kuroda
+                                          CISO, Arasaka Night City Division
+                                          2077-03-14 // EYES ONLY
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  "The net is vast and infinite. But everyone leaves footprints."           ║
+║                                               — Arasaka SOC Motto          ║
+╚══════════════════════════════════════════════════════════════════════════════╝

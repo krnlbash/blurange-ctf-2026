@@ -1,0 +1,25 @@
+System Activity Timeline (reconstructed from MFT + prefetch + event logs)
+Source: memdump_freebsd_vm.raw
+==========================================================================
+
+Timestamp (UTC)          Event
+------------------------ -------------------------------------------------------
+2024-11-13 03:30:01      System boot -- Windows XP SP3
+2024-11-13 03:30:22      explorer.exe started (PID 1488)
+2024-11-13 03:35:14      User 'victim' logged in interactively
+2024-11-13 03:37:52      firefox.exe opened URL: http://evil-update.xyz/patch.exe
+2024-11-13 03:38:02      File CREATED: C:\Users\victim\Downloads\patch.exe (142,336 bytes)
+2024-11-13 03:38:09      patch.exe EXECUTED (PID 1799) -- process short-lived
+2024-11-13 03:38:11      notepad.exe opened (PID 1664) -- decoy
+2024-11-13 03:38:45      cmd.exe spawned (PID 1720) from explorer.exe
+2024-11-13 03:38:58      File CREATED: C:\WINDOWS\Temp\svch0st.exe (142,336 bytes)
+                          MD5:  a3f1e2d9c847b650f918e3d742c1a09b
+                          SHA1: 9b2e4f1a8d73c50627e9a1b43f8d72e9c4b1a030
+2024-11-13 03:39:01      svch0st.exe EXECUTED (PID 1812) -- PARENT: explorer.exe
+2024-11-13 03:39:02      Registry key WRITTEN:
+                            HKLM\...\Run\WindowsDefenderUpdate
+2024-11-13 03:39:03      TCP connection ESTABLISHED: 192.168.56.105:49152 -> 192.168.56.101:4444
+2024-11-13 03:39:33      7z.exe executed -- archive creation with password
+2024-11-13 03:40:01      powershell.exe spawned from svch0st.exe (PID 1812)
+2024-11-13 03:40:05      HTTP POST to 192.168.56.101 -- 143,872 bytes (EXFILTRATION)
+2024-11-13 03:41:07      Memory dump captured by IR team

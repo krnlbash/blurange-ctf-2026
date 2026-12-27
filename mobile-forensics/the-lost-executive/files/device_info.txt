@@ -1,0 +1,123 @@
+=== MOBILE DEVICE INFORMATION ===
+Export Date: 2026-05-06 15:30:00 UTC
+Export Method: Forensic Extraction (Logical Acquisition)
+
+--- DEVICE IDENTIFICATION ---
+Device Model: Samsung Galaxy S24 Pro
+Device ID: D-8372-XJ9K
+IMEI: 358794564837593
+Serial Number: R38M9A2RKEJ
+Phone Number: +1-650-555-0143
+Owner: David Chen (VP Product Strategy)
+
+--- OPERATING SYSTEM ---
+OS: Android 15
+Build: TP1A.220624.014
+Security Patch: 2026-05-01
+Kernel Version: 6.1.21-android15-bp1
+Build Date: 2026-04-15
+
+--- DEVICE LOCATION SETTINGS ---
+Location Services: ENABLED
+Location Mode: "High Accuracy" (GPS + WiFi + Cellular)
+GPS Status: Active
+Bluetooth: Disabled
+WiFi Scanning: Enabled
+Cellular Triangulation: Enabled
+Last Location: 37.7749, -122.4194
+Last Location Timestamp: 2026-05-06 15:15:22 UTC
+Location Accuracy: 5-8 meters
+
+--- TIMEZONE CONFIGURATION ---
+Timezone: America/Los_Angeles (Pacific Daylight Time)
+UTC Offset: UTC-7
+Automatic Timezone: Enabled (follows location)
+Current Time on Device: 2026-05-06 08:15:22 PDT
+
+--- DEVICE HARDWARE SPECS ---
+Processor: Snapdragon 8 Gen 4 Leading Version
+RAM: 12 GB
+Storage: 256 GB (185 GB free)
+Battery: 5000 mAh (82% charged at export)
+Display: 6.8" Dynamic AMOLED 2X, 120Hz
+Sensors: GPS, Gyroscope, Accelerometer, Compass, Barometer
+
+--- CONNECTIVITY STATUS ---
+WiFi: Connected to "MicrosoftReactorSF"
+Signal Strength: 4/4 bars (-45 dBm)
+WiFi Speed: 650 Mbps
+Mobile Network: 4G LTE (backup, WiFi primary)
+Bluetooth: Not Connected
+NFC: Not Active
+
+--- POWER STATUS ---
+Battery Level: 82%
+Battery Status: Good condition (health: 94%)
+Temperature: 32.5°C (normal)
+Charging: Not charging (powered by battery)
+Estimated Runtime: 28 hours
+
+--- LAST KNOWN LOCATION ---
+Latitude: 37.7749°N
+Longitude: -122.4194°W
+Accuracy: ±5 meters
+Altitude: 52 feet above sea level (0.016 km)
+Provider: GPS (high accuracy)
+Last Update: 2026-05-06 15:15:22 UTC
+Status: ACTIVE LOCATION (no movement for 45 minutes)
+
+--- LOCATION HISTORY (Today) ---
+08:45:00 - San Jose, CA (Home) - 37.3382, -121.8863
+09:15:00 - Palo Alto, CA (Office) - 37.4419, -122.1430
+12:45:00 - Mountain View, CA (Restaurant) - 37.5740, -122.2830
+14:30:00 - San Francisco, CA (Microsoft Reactor) - 37.7749, -122.4194 *** CURRENT ***
+
+--- INSTALLED APPLICATIONS RELEVANT TO INVESTIGATION ---
+- Google Maps (Version 2026.05.3)
+- Google Calendar (Version 2026.05.1)
+- Zoom (Version 6.1.2)
+- Slack (Version 42.3.0)
+- Gmail (Version 2026.04.0)
+- Google Drive (Version 2026.05.2)
+- Signal (Version 5.45.0)
+- WhatsApp (Version 24.12.73)
+- Google Photos (Version 6.82.0)
+- Chrome (Version 125.0.6422.165)
+
+--- DEVICE USAGE STATISTICS (Today) ---
+Screen On Time: 4 hours 23 minutes
+Apps Most Used: Zoom (45 min), Google Maps (58 min), Slack (22 min)
+Data Used: 2.8 GB (primarily Zoom video)
+Locations Visited: 4
+WiFi Networks Connected: 4
+Last Activity: 15:15:22 UTC (Zoom meeting)
+
+--- SECURITY STATUS ---
+Device Encryption: Enabled (AES 256-bit)
+Biometric Lock: Enabled (Face ID + Fingerprint)
+Anti-Malware: Clean
+Security Updates: Current
+Google Play Protect: Active
+
+--- ACCOUNT INFORMATION ---
+Google Account: david.chen@company.com
+Microsoft Account: chen.d@company.onmicrosoft.com
+Slack Account: @chen_david
+Zoom Account: chen.d@zoom.us
+Number of Accounts: 12 (various work/personal)
+
+--- BACKUP STATUS ---
+Google Cloud Backup: Last backup 2026-05-06 14:00:00 UTC (before arrival at Reactor)
+Cloud Storage Used: 142 GB of 200 GB
+Backup Status: Automatic (enabled)
+
+--- FORENSIC ACQUISITION NOTES ---
+Acquisition Method: Logical extraction via Android Debug Bridge (ADB)
+Acquisition Date: 2026-05-06 15:30:00 UTC
+Acquisition Duration: 8 minutes
+Integrity Verified: YES (MD5 hash match)
+Data Completeness: 99.8%
+Evidence Chain: Maintained
+Authentication: Completed with device owner permission
+
+=== END DEVICE INFO ===

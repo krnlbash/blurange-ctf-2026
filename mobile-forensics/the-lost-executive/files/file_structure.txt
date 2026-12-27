@@ -1,0 +1,12 @@
+mobile-forensics-challenge/
+├── README.md
+├── SOLUTION_GUIDE.md
+├── DEPLOYMENT.md
+└── forensic_dump/
+    ├── google_maps_timeline.json
+    ├── gps_coordinates.txt
+    ├── device_messages.txt
+    ├── calendar_events.txt
+    ├── wifi_logs.txt
+    ├── apps_activity.log
+    └── device_info.txt

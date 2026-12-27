@@ -1,0 +1,39 @@
+=== ADMIN SOLVE GUIDE -- DO NOT DISTRIBUTE ===
+
+FLAG: BluRange{m3m0ry_d0mp_4rt1f4ct5_r3v34l_4ll}
+
+Step-by-step solution path (multiple valid paths):
+
+PATH A -- Registry Blob (easiest)
+---------------------------------
+1. Open: artifacts/encoded_registry_blob.txt
+2. Take hex: 426c7565 52616e67 657b6d33 6d307279 5f64306d 705f3472 74316634 63743572 5f723376 3334 6c5f 346c6c7d
+3. Convert hex to ASCII:
+   python3 -c "print(bytes.fromhex('426c755 2616e67 657b6d33 6d307279 5f64306d 705f3472 74316634 63743572 5f723376 3334 6c5f 346c6c7d'.replace(' ','')))"
+   => BluRange{m3m0ry_d0mp_4rt1f4ct5_r3v34l_4ll}
+
+PATH B -- strings output (medium)
+----------------------------------
+1. Open: artifacts/strings_suspicious.txt
+2. Flag is embedded directly in the strings output (line 23):
+   BluRange{m3m0ry_d0mp_4rt1f4ct5_r3v34l_4ll}
+   (Simulates finding the flag in a memory-carved binary)
+
+PATH C -- Full Investigation (intended hard path)
+--------------------------------------------------
+1. pslist  -> spot svch0st.exe (typosquat) PID 1812 wrong parent
+2. cmdline -> see -k d4rk_c0mm4nd argument and C2 IP
+3. netscan -> confirm active connection to 192.168.56.101:4444
+4. malfind -> PE injected, strings show PAYLOAD_KEY + install path
+5. registry-> persistence key + binary blob
+6. strings -> full flag in strings output of carved binary
+7. timeline-> complete attack story: download -> exec -> C2 -> exfil
+
+Grading rubric (suggested):
+  Q1: Name of malicious process?         svch0st.exe           [10 pts]
+  Q2: PID of malicious process?          1812                   [10 pts]
+  Q3: C2 IP and port?                    192.168.56.101:4444   [15 pts]
+  Q4: Persistence registry key name?     WindowsDefenderUpdate  [15 pts]
+  Q5: Initial infection vector URL?      http://evil-update.xyz/patch.exe [20 pts]
+  Q6: Exfil archive password?            d4rk_c0mm4nd          [20 pts]
+  Q7: Submit the FLAG                    BluRange{...}         [10 pts]

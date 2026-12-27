@@ -1,0 +1,20 @@
+Delivered-To: finance@yourcompany.com
+Received: from mail.yourcompany.com by inbound.yourcompany.com with ESMTP id 12345; Wed, 06 May 2026 09:15:22 -0400
+Received: from spoofed-server.com (unknown [192.168.1.100]) by mail.yourcompany.com with SMTP id 67890; Wed, 06 May 2026 09:15:21 -0400
+X-Originating-IP: [103.22.45.18]
+From: "Billing Dept" <billing@trusted-vendor.com>
+To: finance@yourcompany.com
+Subject: URGENT: Overdue Invoice #99812
+Date: Wed, 06 May 2026 09:12:00 -0400
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello Finance Team,
+
+Please find attached the link to your overdue invoice for Q2. If this is not paid within 24 hours, your services will be suspended.
+
+Secure Invoice Link:
+cG93ZXJzaGVsbC5leGUgLWMgIkludm9rZS1XZWJSZXF1ZXN0ICdodHRwOi8vbWFsaWNpb3VzLWRvbWFpbi5jb20vcGF5bG9hZC5leGUnOyAvLyBGaWxlSGFzaDogN2Y3MzIzZWY5MDMyMTc2MWQ1ZDA1OGEzZGE3ZjJmYjYyMjgyMzk5M2EyMjFhODY1M2ExNzBmZTg3MzVmNmE0NSI=
+
+Thank you,
+Billing Department

@@ -1,0 +1,159 @@
+# ============================================================================
+# ARASAKA CORPORATION — BLACKWALL-WEST SUBNET
+# Log Source  : /var/log/auth.log
+# Host        : corps-relay03.blackwall
+# Collected   : 2077-03-14 06:15:00 NCT
+# Case ID     : ARK-SOC-2077-0314
+# NOTE        : Partial log — 02:00 NCT to 06:00 NCT window only
+# ============================================================================
+
+Mar 14 02:01:03 corps-relay03 sshd[4821]: Server listening on 0.0.0.0 port 22.
+Mar 14 02:01:03 corps-relay03 sshd[4821]: Server listening on :: port 22.
+Mar 14 02:03:11 corps-relay03 sshd[4832]: Accepted publickey for takemura_s from 10.77.1.5 port 51022 ssh2: RSA SHA256:xK9mZpL3nQwR8vYtA2cD7fGhJkMnPqSu
+Mar 14 02:03:14 corps-relay03 sshd[4832]: pam_unix(sshd:session): session opened for user takemura_s by (uid=0)
+Mar 14 02:03:14 corps-relay03 systemd-logind[812]: New session 441 of user takemura_s.
+Mar 14 02:17:52 corps-relay03 sshd[4901]: Accepted publickey for judy_A from 10.77.1.9 port 44391 ssh2: RSA SHA256:mN3kPxQ7rStU9wVyB4eF6hIjLmOpRtWz
+Mar 14 02:17:55 corps-relay03 sshd[4901]: pam_unix(sshd:session): session opened for user judy_A by (uid=0)
+Mar 14 02:17:55 corps-relay03 systemd-logind[812]: New session 442 of user judy_A.
+
+Mar 14 02:44:07 corps-relay03 sshd[5023]: Invalid user admin from 185.220.101.47 port 38291
+Mar 14 02:44:07 corps-relay03 sshd[5023]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.220.101.47
+Mar 14 02:44:08 corps-relay03 sshd[5023]: Failed password for invalid user admin from 185.220.101.47 port 38291 ssh2
+Mar 14 02:44:09 corps-relay03 sshd[5024]: Invalid user administrator from 185.220.101.47 port 38294
+Mar 14 02:44:09 corps-relay03 sshd[5024]: Failed password for invalid user administrator from 185.220.101.47 port 38294 ssh2
+Mar 14 02:44:10 corps-relay03 sshd[5025]: Invalid user root from 185.220.101.47 port 38301
+Mar 14 02:44:10 corps-relay03 sshd[5025]: Failed password for invalid user root from 185.220.101.47 port 38301 ssh2
+Mar 14 02:44:11 corps-relay03 sshd[5026]: Invalid user oracle from 185.220.101.47 port 38309
+Mar 14 02:44:11 corps-relay03 sshd[5026]: Failed password for invalid user oracle from 185.220.101.47 port 38309 ssh2
+Mar 14 02:44:12 corps-relay03 sshd[5027]: Invalid user postgres from 185.220.101.47 port 38317
+Mar 14 02:44:12 corps-relay03 sshd[5027]: Failed password for invalid user postgres from 185.220.101.47 port 38317 ssh2
+Mar 14 02:44:13 corps-relay03 sshd[5028]: Invalid user ubuntu from 185.220.101.47 port 38325
+Mar 14 02:44:13 corps-relay03 sshd[5028]: Failed password for invalid user ubuntu from 185.220.101.47 port 38325 ssh2
+Mar 14 02:44:14 corps-relay03 sshd[5029]: Invalid user deploy from 185.220.101.47 port 38330
+Mar 14 02:44:14 corps-relay03 sshd[5029]: Failed password for invalid user deploy from 185.220.101.47 port 38330 ssh2
+Mar 14 02:44:17 corps-relay03 sshd[5030]: Invalid user git from 185.220.101.47 port 38341
+Mar 14 02:44:17 corps-relay03 sshd[5030]: Failed password for invalid user git from 185.220.101.47 port 38341 ssh2
+Mar 14 02:44:20 corps-relay03 sshd[5101]: Disconnecting: Too many authentication failures from 185.220.101.47
+Mar 14 02:44:21 corps-relay03 sshd[5101]: PAM service(sshd) ignoring max retries; 8 > 3
+Mar 14 02:44:22 corps-relay03 kernel: [ICE-DROP] src=185.220.101.47 reason=threshold_exceeded policy=perimeter-auto
+Mar 14 02:44:22 corps-relay03 pam_arasaka[5102]: session_token=czFsdjNyaDRuZF9yMHNl uid=UNKNOWN src=185.220.101.47 status=BLOCKED
+# --- 185.220.101.47 blocked. Generic Tor scanner. Session token logged for audit only. ---
+
+Mar 14 02:58:30 corps-relay03 sshd[5190]: Invalid user takemura_s from 92.118.160.12 port 49771
+Mar 14 02:58:30 corps-relay03 sshd[5190]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=92.118.160.12
+Mar 14 02:58:31 corps-relay03 sshd[5190]: Failed password for invalid user takemura_s from 92.118.160.12 port 49771 ssh2
+Mar 14 02:58:33 corps-relay03 sshd[5191]: Failed password for judy_A from 92.118.160.12 port 49778 ssh2
+Mar 14 02:58:35 corps-relay03 sshd[5192]: Failed password for judy_A from 92.118.160.12 port 49784 ssh2
+Mar 14 02:58:37 corps-relay03 sshd[5193]: Failed password for judy_A from 92.118.160.12 port 49791 ssh2
+Mar 14 02:58:41 corps-relay03 sshd[5194]: Failed password for svc_netmon from 92.118.160.12 port 49800 ssh2
+Mar 14 02:58:43 corps-relay03 sshd[5195]: Failed password for svc_netmon from 92.118.160.12 port 49803 ssh2
+Mar 14 02:58:45 corps-relay03 sshd[5196]: Failed password for svc_netmon from 92.118.160.12 port 49808 ssh2
+Mar 14 02:58:47 corps-relay03 sshd[5197]: Failed password for svc_backup from 92.118.160.12 port 49815 ssh2
+Mar 14 02:58:49 corps-relay03 sshd[5198]: Failed password for svc_backup from 92.118.160.12 port 49819 ssh2
+Mar 14 02:58:51 corps-relay03 sshd[5199]: Failed password for svc_backup from 92.118.160.12 port 49824 ssh2
+Mar 14 02:58:53 corps-relay03 sshd[5200]: Failed password for svc_backup from 92.118.160.12 port 49829 ssh2
+Mar 14 02:59:01 corps-relay03 sshd[5201]: Failed password for arasaka_ops from 92.118.160.12 port 49840 ssh2
+Mar 14 02:59:03 corps-relay03 sshd[5202]: Failed password for arasaka_ops from 92.118.160.12 port 49845 ssh2
+Mar 14 02:59:05 corps-relay03 sshd[5203]: Failed password for arasaka_ops from 92.118.160.12 port 49849 ssh2
+Mar 14 02:59:09 corps-relay03 sshd[5204]: Failed password for netwatch_svc from 92.118.160.12 port 49857 ssh2
+Mar 14 02:59:11 corps-relay03 sshd[5205]: Failed password for netwatch_svc from 92.118.160.12 port 49861 ssh2
+Mar 14 02:59:13 corps-relay03 sshd[5206]: Failed password for netwatch_svc from 92.118.160.12 port 49866 ssh2
+Mar 14 02:59:17 corps-relay03 sshd[5207]: Failed password for relay_admin from 92.118.160.12 port 49872 ssh2
+Mar 14 02:59:19 corps-relay03 sshd[5208]: Failed password for relay_admin from 92.118.160.12 port 49877 ssh2
+Mar 14 02:59:21 corps-relay03 sshd[5209]: Failed password for relay_admin from 92.118.160.12 port 49881 ssh2
+Mar 14 02:59:25 corps-relay03 sshd[5210]: Failed password for db_repl from 92.118.160.12 port 49890 ssh2
+Mar 14 02:59:27 corps-relay03 sshd[5211]: Failed password for db_repl from 92.118.160.12 port 49895 ssh2
+Mar 14 02:59:29 corps-relay03 sshd[5212]: Failed password for db_repl from 92.118.160.12 port 49901 ssh2
+Mar 14 02:59:33 corps-relay03 sshd[5213]: Failed password for svc_logger from 92.118.160.12 port 49909 ssh2
+Mar 14 02:59:35 corps-relay03 sshd[5214]: Failed password for svc_logger from 92.118.160.12 port 49913 ssh2
+Mar 14 02:59:37 corps-relay03 sshd[5215]: Failed password for svc_logger from 92.118.160.12 port 49918 ssh2
+Mar 14 02:59:41 corps-relay03 sshd[5216]: Failed password for blackwall_svc from 92.118.160.12 port 49924 ssh2
+Mar 14 02:59:43 corps-relay03 sshd[5217]: Failed password for blackwall_svc from 92.118.160.12 port 49929 ssh2
+Mar 14 02:59:45 corps-relay03 sshd[5218]: Failed password for blackwall_svc from 92.118.160.12 port 49933 ssh2
+Mar 14 02:59:49 corps-relay03 sshd[5219]: Failed password for svc_watchdog from 92.118.160.12 port 49941 ssh2
+Mar 14 02:59:51 corps-relay03 sshd[5220]: Failed password for svc_watchdog from 92.118.160.12 port 49945 ssh2
+Mar 14 02:59:53 corps-relay03 sshd[5221]: Failed password for svc_watchdog from 92.118.160.12 port 49950 ssh2
+Mar 14 02:59:57 corps-relay03 sshd[5222]: Failed password for vik_maint from 92.118.160.12 port 49958 ssh2
+Mar 14 02:59:59 corps-relay03 sshd[5223]: Failed password for vik_maint from 92.118.160.12 port 49962 ssh2
+Mar 14 03:00:01 corps-relay03 sshd[5224]: Failed password for vik_maint from 92.118.160.12 port 49967 ssh2
+Mar 14 03:00:05 corps-relay03 sshd[5225]: Failed password for goro_svc from 92.118.160.12 port 49974 ssh2
+Mar 14 03:00:07 corps-relay03 sshd[5226]: Failed password for goro_svc from 92.118.160.12 port 49979 ssh2
+Mar 14 03:00:09 corps-relay03 sshd[5227]: Failed password for goro_svc from 92.118.160.12 port 49983 ssh2
+Mar 14 03:00:13 corps-relay03 sshd[5228]: Failed password for rogue_ai from 92.118.160.12 port 49991 ssh2
+Mar 14 03:00:15 corps-relay03 sshd[5229]: Failed password for rogue_ai from 92.118.160.12 port 49995 ssh2
+Mar 14 03:00:17 corps-relay03 sshd[5230]: Failed password for rogue_ai from 92.118.160.12 port 50001 ssh2
+Mar 14 03:00:21 corps-relay03 sshd[5231]: Failed password for svc_puppet from 92.118.160.12 port 50009 ssh2
+Mar 14 03:00:23 corps-relay03 sshd[5232]: Failed password for svc_puppet from 92.118.160.12 port 50013 ssh2
+Mar 14 03:00:25 corps-relay03 sshd[5233]: Failed password for svc_puppet from 92.118.160.12 port 50018 ssh2
+Mar 14 03:00:29 corps-relay03 sshd[5234]: Failed password for silverhand from 92.118.160.12 port 50024 ssh2
+Mar 14 03:00:31 corps-relay03 sshd[5235]: Failed password for silverhand from 92.118.160.12 port 50029 ssh2
+Mar 14 03:00:33 corps-relay03 sshd[5236]: Failed password for silverhand from 92.118.160.12 port 50033 ssh2
+Mar 14 03:00:37 corps-relay03 sshd[5237]: Failed password for subnet_mon from 92.118.160.12 port 50041 ssh2
+Mar 14 03:00:39 corps-relay03 sshd[5238]: Failed password for subnet_mon from 92.118.160.12 port 50045 ssh2
+Mar 14 03:00:41 corps-relay03 sshd[5239]: Failed password for subnet_mon from 92.118.160.12 port 50049 ssh2
+Mar 14 03:00:47 corps-relay03 sshd[5240]: Accepted password for svc_netmon from 92.118.160.12 port 50058 ssh2
+Mar 14 03:00:47 corps-relay03 sshd[5240]: pam_unix(sshd:session): session opened for user svc_netmon by (uid=0)
+Mar 14 03:00:47 corps-relay03 systemd-logind[812]: New session 443 of user svc_netmon.
+Mar 14 03:00:48 corps-relay03 pam_arasaka[5241]: env_snapshot uid=1004 user=svc_netmon src=92.118.160.12 PS1_enc=Y3U0YWdiel93NHB4 tty=pts/2 method=password
+
+Mar 14 03:00:49 corps-relay03 sshd[5241]: pam_unix(sshd:session): session opened for user svc_netmon by (uid=1004)
+Mar 14 03:01:02 corps-relay03 sudo[5290]: svc_netmon : command not allowed ; TTY=pts/2 ; PWD=/home/svc_netmon ; USER=root ; COMMAND=/bin/bash
+Mar 14 03:01:05 corps-relay03 sudo[5291]: svc_netmon : command not allowed ; TTY=pts/2 ; PWD=/home/svc_netmon ; USER=root ; COMMAND=/usr/bin/passwd
+Mar 14 03:01:11 corps-relay03 sshd[5301]: Accepted publickey for takemura_s from 10.77.1.5 port 51890 ssh2: RSA SHA256:xK9mZpL3nQwR8vYtA2cD7fGhJkMnPqSu
+Mar 14 03:01:14 corps-relay03 sshd[5301]: pam_unix(sshd:session): session opened for user takemura_s by (uid=0)
+
+Mar 14 03:02:44 corps-relay03 sshd[5340]: Did not receive identification string from 92.118.160.12 port 50201
+Mar 14 03:03:17 corps-relay03 sshd[5350]: Received disconnect from 92.118.160.12 port 50058: 11: disconnected by user
+Mar 14 03:03:17 corps-relay03 sshd[5350]: Disconnected from user svc_netmon 92.118.160.12 port 50058
+Mar 14 03:03:17 corps-relay03 sshd[5350]: pam_unix(sshd:session): session closed for user svc_netmon
+
+Mar 14 03:04:01 corps-relay03 CRON[5401]: (svc_logger) CMD (/usr/local/bin/netlog_rotate.sh >> /var/log/netlog/rotate.log 2>&1)
+Mar 14 03:05:19 corps-relay03 sshd[5421]: Invalid user v_sec from 92.118.160.12 port 50891
+Mar 14 03:05:19 corps-relay03 sshd[5421]: Failed password for invalid user v_sec from 92.118.160.12 port 50891 ssh2
+Mar 14 03:05:21 corps-relay03 sshd[5422]: Failed password for judy_A from 92.118.160.12 port 50897 ssh2
+Mar 14 03:05:25 corps-relay03 sshd[5423]: Failed password for takemura_s from 92.118.160.12 port 50903 ssh2
+
+Mar 14 03:07:33 corps-relay03 sshd[5490]: Accepted password for svc_netmon from 92.118.160.12 port 51204 ssh2
+Mar 14 03:07:33 corps-relay03 sshd[5490]: pam_unix(sshd:session): session opened for user svc_netmon by (uid=0)
+Mar 14 03:07:33 corps-relay03 systemd-logind[812]: New session 447 of user svc_netmon.
+
+Mar 14 03:07:41 corps-relay03 sshd[5510]: Accepted publickey for judy_A from 10.77.1.9 port 44812 ssh2: RSA SHA256:mN3kPxQ7rStU9wVyB4eF6hIjLmOpRtWz
+Mar 14 03:07:44 corps-relay03 sshd[5510]: pam_unix(sshd:session): session opened for user judy_A by (uid=0)
+
+Mar 14 03:09:02 corps-relay03 sshd[5560]: Received disconnect from 92.118.160.12 port 51204: 11: disconnected by user
+Mar 14 03:09:02 corps-relay03 sshd[5560]: pam_unix(sshd:session): session closed for user svc_netmon
+Mar 14 03:09:14 corps-relay03 sshd[5571]: Connection from 10.77.2.31 port 52001
+Mar 14 03:09:15 corps-relay03 sshd[5571]: Accepted publickey for svc_netmon from 10.77.2.31 port 52001 ssh2: RSA SHA256:Zp7qRsT2uVwX4yAb6cEf8gHiJkLmNoPq
+Mar 14 03:09:15 corps-relay03 sshd[5571]: pam_unix(sshd:session): session opened for user svc_netmon by (uid=0)
+Mar 14 03:09:15 corps-relay03 systemd-logind[812]: New session 449 of user svc_netmon.
+
+Mar 14 03:09:22 corps-relay03 sshd[5580]: Accepted publickey for takemura_s from 10.77.1.5 port 52144 ssh2: RSA SHA256:xK9mZpL3nQwR8vYtA2cD7fGhJkMnPqSu
+Mar 14 03:09:25 corps-relay03 sshd[5580]: pam_unix(sshd:session): session opened for user takemura_s by (uid=0)
+
+Mar 14 03:11:07 corps-relay03 sshd[5610]: Received disconnect from 10.77.2.31 port 52001: 11: disconnected by user
+Mar 14 03:11:07 corps-relay03 sshd[5610]: pam_unix(sshd:session): session closed for user svc_netmon
+Mar 14 03:14:55 corps-relay03 CRON[5701]: (svc_logger) CMD (/usr/local/bin/netlog_rotate.sh >> /var/log/netlog/rotate.log 2>&1)
+Mar 14 03:19:03 corps-relay03 sshd[5780]: Received disconnect from 10.77.1.5 port 52144: 11: disconnected by user
+Mar 14 03:19:03 corps-relay03 sshd[5780]: pam_unix(sshd:session): session closed for user takemura_s
+Mar 14 03:31:44 corps-relay03 sshd[5901]: Received disconnect from 10.77.1.9 port 44812: 11: disconnected by user
+Mar 14 03:31:44 corps-relay03 sshd[5901]: pam_unix(sshd:session): session closed for user judy_A
+Mar 14 04:04:01 corps-relay03 CRON[6001]: (svc_logger) CMD (/usr/local/bin/netlog_rotate.sh >> /var/log/netlog/rotate.log 2>&1)
+Mar 14 04:52:11 corps-relay03 sshd[6201]: Accepted publickey for takemura_s from 10.77.1.5 port 53901 ssh2: RSA SHA256:xK9mZpL3nQwR8vYtA2cD7fGhJkMnPqSu
+Mar 14 04:52:14 corps-relay03 sshd[6201]: pam_unix(sshd:session): session opened for user takemura_s by (uid=0)
+Mar 14 04:52:31 corps-relay03 sudo[6230]: takemura_s : TTY=pts/3 ; PWD=/home/takemura_s ; USER=root ; COMMAND=/usr/bin/systemctl status sshd
+Mar 14 04:52:44 corps-relay03 sudo[6231]: takemura_s : TTY=pts/3 ; PWD=/home/takemura_s ; USER=root ; COMMAND=/usr/bin/last -20
+Mar 14 04:52:58 corps-relay03 sudo[6232]: takemura_s : TTY=pts/3 ; PWD=/home/takemura_s ; USER=root ; COMMAND=/bin/grep svc_netmon /var/log/auth.log
+Mar 14 04:53:04 corps-relay03 sudo[6233]: takemura_s : TTY=pts/3 ; PWD=/home/takemura_s ; USER=root ; COMMAND=/bin/netstat -tnp
+Mar 14 05:01:19 corps-relay03 sshd[6301]: Received disconnect from 10.77.1.5 port 53901: 11: disconnected by user
+Mar 14 05:01:19 corps-relay03 sshd[6301]: pam_unix(sshd:session): session closed for user takemura_s
+Mar 14 05:04:01 corps-relay03 CRON[6401]: (svc_logger) CMD (/usr/local/bin/netlog_rotate.sh >> /var/log/netlog/rotate.log 2>&1)
+
+# ============================================================================
+# [INTEGRITY BLOCK — ARASAKA SOC AUTO-GENERATED]
+# log_hash    : sha256:9f4a2b1c8d7e3f0a5b6c9d2e1f4a7b8c
+# relay_node  : corps-relay03.blackwall
+# analyst_tag : ARK-SOC-2077-0314-R03
+# icp_version : 4.2.1
+# sys_marker  : 0x34
+# integrity   : VERIFIED
+# ============================================================================

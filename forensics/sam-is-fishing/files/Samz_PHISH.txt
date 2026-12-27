@@ -1,0 +1,18 @@
+From: IT Support <it-security@micr0soft-secure.com>
+Reply-To: admin@company-support.net
+To: employee@company.com
+X-Report-ID: 91a7-SEC-LOG-4432
+Subject: [Action Required] Security Policy Violation Detected (Code: 0xA19F)
+
+Dear User,
+
+Our automated monitoring system has detected suspicious activity on your account.
+
+To avoid temporary suspension, please verify your session immediately:
+
+https://secure-login.verify-account-access.com/session-check?session=Kkg4SiRFQ0VDOTNEL1FGUTNFJS1EMVdFUlBDT0VENkI2KjJDTTY4T0VEJDk2NyVFVjJDQiREN0I2RFk2&ref=login&token=fVRoaXMgaXMgbm90IHRoZSBmbGFnfQ==
+
+Failure to complete verification within 30 minutes will result in account lockout.
+
+IT Security Operations Center  
+Automated Response System v3.7

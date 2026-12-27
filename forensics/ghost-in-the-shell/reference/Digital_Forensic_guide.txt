@@ -1,0 +1,31 @@
+==========================================
+ BluRange CTF — Digital Forensics
+ Challenge: "Ghost in the Shell"
+ Difficulty: Medium-Hard | Time: 60 min
+==========================================
+
+SCENARIO:
+Your IR team was paged at 03:41 UTC. A Windows XP
+machine appears compromised. A junior analyst captured
+a memory image and extracted key artifacts using
+Volatility 2.6. Reconstruct the attack and find the flag.
+
+DOWNLOAD ARTIFACTS: [paste your link here]
+
+QUESTIONS (submit all answers):
+  Q1. Name of the malicious process?
+  Q2. PID of that process?
+  Q3. C2 IP and port (format: IP:port)?
+  Q4. Registry value name used for persistence?
+  Q5. Initial infection URL the victim visited?
+  Q6. Password used to encrypt the exfil archive?
+  Q7. Submit the FLAG (format: BluRange{...})
+
+HINTS (ask organizer, points deducted):
+  Hint 1: -5 pts
+  Hint 2: -5 pts  
+  Hint 3: -10 pts
+
+FLAG FORMAT: BluRange{...}
+Tools: Python3, CyberChef, grep, strings
+==========================================

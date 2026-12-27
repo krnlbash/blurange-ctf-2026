@@ -1,0 +1,39 @@
+=== GPS DEVICE SENSOR DATA DUMP ===
+Device: Samsung Galaxy S24 Pro
+Sensor: GPS + Gyroscope
+Extract Date: 2026-05-06 15:30:00 UTC
+Data Range: 2026-05-06 08:00:00 - 2026-05-06 15:20:00 UTC
+
+--- GPS Coordinates Log ---
+
+[08:45:23] LAT: 37.3382 LON: -121.8863 ACC: 22m SPEED: 45 km/h (leaving home)
+[09:15:44] LAT: 37.4419 LON: -122.1430 ACC: 18m SPEED: 0 km/h (arrived office)
+[10:35:12] LAT: 37.4419 LON: -122.1430 ACC: 15m SPEED: 0 km/h (stationary)
+[12:45:33] LAT: 37.5740 LON: -122.2830 ACC: 25m SPEED: 52 km/h (lunch break drive)
+[13:30:01] LAT: 37.5740 LON: -122.2830 ACC: 12m SPEED: 0 km/h (restaurant)
+[14:02:15] LAT: 37.7900 LON: -122.3900 ACC: 35m SPEED: 78 km/h (driving to SF)
+[14:15:45] LAT: 37.7810 LON: -122.4080 ACC: 28m SPEED: 42 km/h (traffic in SF)
+[14:28:33] LAT: 37.7755 LON: -122.4185 ACC: 18m SPEED: 12 km/h (approaching destination)
+[14:30:01] LAT: 37.7749 LON: -122.4194 ACC: 8m SPEED: 0 km/h (stopped/arrived)
+[14:30:15] LAT: 37.7749 LON: -122.4194 ACC: 7m SPEED: 0 km/h (stationary)
+[14:45:30] LAT: 37.7749 LON: -122.4194 ACC: 8m SPEED: 0 km/h (stationary - inside building)
+[15:00:45] LAT: 37.7749 LON: -122.4194 ACC: 6m SPEED: 0 km/h (stationary)
+[15:15:22] LAT: 37.7749 LON: -122.4194 ACC: 5m SPEED: 0 km/h (LAST RECORDED POSITION)
+
+--- GPS Accuracy Notes ---
+Accuracy degrades at: 08:00 - 10:00 (urban canyon)
+Best accuracy at: 14:30 onwards (open space on Market Street)
+Final position confidence: 99.2%
+Signal: 4/4 satellites locked
+
+--- Gyroscope Data Summary ---
+14:30-14:35: Device vertical (walking into building)
+14:35-15:15: Device stationary (indoors, slight fluctuations from hand movement)
+15:15: Device still stationary (last reading)
+
+--- Altitude Data ---
+14:00: Sea level elevation (SF at 52 ft / 16m above sea level)
+14:30: Elevation stable at ground floor level (110 Market Street)
+Notes: No elevation changes after arrival (single floor, indoor meeting)
+
+=== END GPS DUMP ===

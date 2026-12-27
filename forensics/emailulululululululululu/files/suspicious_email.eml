@@ -1,0 +1,62 @@
+Return-Path: <accounts@legit-company.com>
+Received: from mail-out.legit-company.com (mail-out.legit-company.com [198.51.100.22])
+        by mx.victim-corp.net (Postfix) with ESMTPS id 9F3A1CC042
+        for <finance@victim-corp.net>; Mon, 28 Apr 2025 17:45:12 +0500 (PKT)
+Received: from relay4.eu-west.legit-company.com (relay4.eu-west.legit-company.com [203.0.113.88])
+        by mail-out.legit-company.com (Postfix) with ESMTP id 7A2C0BB031
+        for <finance@victim-corp.net>; Mon, 28 Apr 2025 12:45:09 +0000 (UTC)
+Received: from smtp-gateway.tor-exit-node.net (unknown [185.220.101.47])
+        by relay4.eu-west.legit-company.com (Postfix) with ESMTPA id 5B1D9AA020
+        for <finance@victim-corp.net>; Mon, 28 Apr 2025 14:45:05 +0200 (CEST)
+Received: from [10.88.44.201] (attacker-internal [10.88.44.201])
+        by smtp-gateway.tor-exit-node.net (Exim 4.94) with ESMTPA id 3C0E8991F
+        for <finance@victim-corp.net>; Mon, 28 Apr 2025 03:45:01 -0800 (PST)
+Message-ID: <20250428041430.1B9C3A7E44@micros0ft-support.com>
+Date: Mon, 28 Apr 2025 09:45:00 +0500 (PKT)
+From: "Accounts Department" <accounts@legit-company.com>
+Reply-To: attacker-harvest@protonmail.com
+To: finance@victim-corp.net
+Subject: Invoice April 2025 - Action Required
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_MimePart_Invoice_20250428_0xD34DB33F"
+X-Mailer: Microsoft Outlook 16.0.14326.20454
+X-Mail-Routing: route=EU-WEST; iv=TWFpbFJvdXRlSW5mbzAwMQ==; hop=4; ts=1714268700
+X-Spam-Status: No, score=-1.2
+Authentication-Results: mx.victim-corp.net;
+   spf=softfail (sender IP 185.220.101.47 not in SPF record) smtp.mailfrom=legit-company.com;
+   dkim=fail (signature verification failed) header.d=legit-company.com;
+   dmarc=fail action=quarantine header.from=legit-company.com
+
+--=_MimePart_Invoice_20250428_0xD34DB33F
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: base64
+
+RGVhciBWYWx1ZWQgQ2xpZW50LA0KDQpQbGVhc2UgZmluZCBhdHRhY2hlZCB5b3VyIGludm9pY2Ug
+Zm9yIEFwcmlsIDIwMjUuDQoNClRoaXMgaW52b2ljZSBpcyBkdWUgd2l0aGluIDMwIGRheXMgb2Yg
+cmVjZWlwdC4NCklmIHlvdSBoYXZlIGFueSBxdWVzdGlvbnMsIHBsZWFzZSBjb250YWN0IGFjY291
+bnRzQGxlZ2l0LWNvbXBhbnkuY29tDQoNClJlZ2FyZHMsDQpBY2NvdW50cyBEZXBhcnRtZW50DQpM
+ZWdpdCBDb21wYW55IEx0ZC4NCg==
+
+--=_MimePart_Invoice_20250428_0xD34DB33F
+Content-Type: application/pdf; name="invoice_april2025.pdf"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice_april2025.pdf"
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CgoyIDAgb2JqCjw8IC9UeXBlIC9QYWdlcyAvS2lkcyBbMyAwIFJdIC9Db3VudCAxID4+CmVuZG9i
+agoKMyAwIG9iago8PCAvVHlwZSAvUGFnZSAvUGFyZW50IDIgMCBSIC9NZWRpYUJveCBbMCAwIDYx
+MiA3OTJdCiAgIC9Db250ZW50cyA0IDAgUiAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA1IDAg
+UiA+PiA+PiA+PgplbmRvYmoKCjQgMCBvYmoKPDwgL0xlbmd0aCA0NCA+PgpzdHJlYW0KQlQgL0Yx
+IDEyIFRmIDEwMCA3MDAgVGQgKEludm9pY2UgIzIwMjUtMDQpIFRqIEVUCmVuZHN0cmVhbQplbmRv
+YmoKCjUgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVs
+dmV0aWNhID4+CmVuZG9iagoKNiAwIG9iago8PCAvVHlwZSAvSW5mbwogICAvVGl0bGUgKEludm9p
+Y2UgQXByaWwgMjAyNSkKICAgL0F1dGhvciAoQWNjb3VudHMgRGVwYXJ0bWVudCkKICAgL1N1Ympl
+Y3QgKFBheW1lbnQgSW52b2ljZSkKICAgL0NyZWF0b3IgKDR2cmxBRnV6Um1GR3ZXcnZRVUtjUXl1
+aUQrMm5rMmZleUU1MUZyNjFOOUE9KQogICAvUHJvZHVjZXIgKE1pY3Jvc29mdCBXb3JkIDIwMTkp
+CiAgIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNTA0MDExMjAwMDArMDUnMDAnKQo+PgplbmRvYmoKCnhy
+ZWYKMCA3CjAwMDAwMDAwMDAgNjU1MzUgZgowMDAwMDAwMDA5IDAwMDAwIG4KMDAwMDAwMDA1OCAw
+MDAwMCBuCjAwMDAwMDAxMTUgMDAwMDAgbgowMDAwMDAwMjY2IDAwMDAwIG4KMDAwMDAwMDM2MCAw
+MDAwMCBuCjAwMDAwMDA0NDEgMDAwMDAgbgoKdHJhaWxlcgo8PCAvU2l6ZSA3IC9Sb290IDEgMCBS
+IC9JbmZvIDYgMCBSID4+CnN0YXJ0eHJlZgo2MDAKJSVFT0Y=
+
+--=_MimePart_Invoice_20250428_0xD34DB33F--

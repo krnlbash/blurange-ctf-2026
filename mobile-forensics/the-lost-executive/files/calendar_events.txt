@@ -1,0 +1,85 @@
+=== DEVICE CALENDAR EXPORT ===
+Device: Samsung Galaxy S24 Pro
+Calendar: Google Calendar & Outlook
+Export Date: 2026-05-06 15:30:00 UTC
+Timezone: America/Los_Angeles (Pacific)
+
+--- CALENDAR EVENTS - May 6, 2026 ---
+
+EVENT 1:
+Title: "Commute to Office"
+Time: 08:30 AM - 09:15 AM
+Location: "Home to Palo Alto Office"
+Type: RECURRING (every weekday)
+Status: COMPLETED
+Notes: "Morning drive from San Jose"
+
+EVENT 2:
+Title: "Product Team Standup"
+Time: 10:00 AM - 10:30 AM
+Location: "Palo Alto Office, Building A, Conference Room 2"
+Attendees: Sarah Kim, Marcus Rodriguez, 4 others
+Status: COMPLETED
+Notes: "Weekly sync"
+
+EVENT 3:
+Title: "Lunch Break"
+Time: 12:45 PM - 1:30 PM
+Location: "Mountain View, CA - Restaurant District"
+Type: PERSONAL
+Status: COMPLETED
+Notes: "Team lunch with Sarah"
+
+EVENT 4:
+Title: "Product Strategy Sync"
+Time: 2:30 PM - 3:45 PM
+Location: "Microsoft Reactor, 110 Market Street, San Francisco, CA 94103"
+Address: "110 Market Street, San Francisco, CA 94103, United States"
+Coordinates: "37.7749, -122.4194"
+Organizer: "Sarah Kim <sarah.kim@company.com>"
+Attendees: 
+  - David Chen (ACCEPTED)
+  - Sarah Kim (ORGANIZER)
+  - Marcus Rodriguez (ACCEPTED)
+  - Jennifer Kim (ACCEPTED)
+Meeting Room: "Microsoft Reactor - Meeting Room 4B"
+Conference Call: "Zoom: https://zoom.us/j/891234567"
+Description: "Quarterly product strategy sync with Microsoft Reactor team. Discussing Q3 roadmap, feature prioritization, and partnership opportunities."
+Reminders: 
+  - 15 minutes before (2:15 PM)
+  - 1 hour before (1:30 PM)
+Event Confirmed: YES
+Status: ACTIVE (IN PROGRESS at 3:00 PM)
+
+EVENT 5:
+Title: "Board Meeting - Rescheduled"
+Time: 4:00 PM - 5:30 PM
+Location: "Palo Alto Office, Building C, Board Room"
+Status: PENDING
+Notes: "NOTE: VP Chen notified he'd be attending remotely or late due to SF meeting"
+
+EVENT 6:
+Title: "Commute Home"
+Time: 5:30 PM - 6:15 PM
+Location: "San Francisco to San Jose"
+Type: RECURRING
+Status: TENTATIVE
+Notes: "Evening drive"
+
+--- CALENDAR LOCATION HISTORY ---
+Previous Microsoft Reactor visits:
+- April 22, 2026: 2:00 PM - 4:00 PM (Product Demo)
+- April 8, 2026: 10:00 AM - 12:00 PM (Strategy Meeting)
+- March 25, 2026: 1:00 PM - 3:00 PM (Partnership Discussion)
+
+All previous meetings at same location: 110 Market Street, SF
+
+--- LOCATION DETAILS FROM CALENDAR ---
+Name: Microsoft Reactor San Francisco
+Full Address: 110 Market Street, San Francisco, CA 94103, United States
+GPS Coordinates: 37.7749, -122.4194
+Phone: +1-415-555-0156
+Website: www.microsoftreactor.dev/san-francisco
+Notes in Calendar: "Modern office with great views. Parking available in building."
+
+=== END CALENDAR EXPORT ===

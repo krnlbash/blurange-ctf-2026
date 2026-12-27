@@ -1,0 +1,9 @@
+strings output -- svch0st.exe (PID 1812)
+==========================================================================
+/bin/sh [cite: 16]
+/tmp/.ghost
+[ERROR] Decryption failed using key 0xDEADBEEFCAFE.
+[ERROR] Integrity check failed for blob: 0x41424344...
+[DEBUG] XOR_ROUTINE: Key sourced from 's' parameter.
+[DEBUG] HINT: The 'DataStore' value is Base64. Decode first. 
+VERSION=GhostRAT/2.0
