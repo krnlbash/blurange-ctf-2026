@@ -41,7 +41,7 @@ The platform format is `BluRange{...}`, but these files produce something else a
 - **Operation Phish-Hook:** the malware family `agenttesla` is the author's answer and could not be checked offline.
 
 ### Solved on the scoreboard, but no solution here
-The scoreboard shows krnlbash with 41 solves, including The Phantom Artifact, The Deleted Evidence and The Malicious Attachment; every category except forensics is fully ticked, which implies IronChat too. No accepted flag for these is in any export.
+The scoreboard shows 41 solves, including The Phantom Artifact, The Deleted Evidence and The Malicious Attachment; every category except forensics is fully ticked, which implies IronChat too. No accepted flag for these is in any export.
 
 ### Authors
 - **The Archive Within an Archive:** credited to Afham in the export; the sealing scheme is identical to The Midnight Handoff (Umer). Neither has an author bundle.
