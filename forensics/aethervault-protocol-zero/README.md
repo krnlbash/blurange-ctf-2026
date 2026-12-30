@@ -1,11 +1,8 @@
 # AetherVault: Protocol Zero
 
-forensics, 234 pts, by Impulse.
-flag: `BluRange{kRun0s_chUnk_d3fr4gm3nt_c0rr3l4t10n_9a4f2e}`
+> dead node, disk in a custom scattered container format. recover the real record, everything else is decoys.
 
-## the gist
-
-dead node, disk in a custom scattered container format. recover the real record, everything else is decoys.
+`forensics`  ·  `234 pts`  ·  `solved`
 
 ## how i did it
 
@@ -16,7 +13,14 @@ dead node, disk in a custom scattered container format. recover the real record,
 5. aes-256-ctr the table, keep the 16 live entries, check each chunk mac, undo the byte mixing (rol3 then xor), check each crc.
 6. join by sequence and aes-256-ctr with sha256(key_a + key_b + AETHER_PROTOCOL_ZERO_PAYLOAD). out comes a tar with vault_secret.txt.
 
-theres a script: `python solve.py` (python 3, no installs).
+run it: `python solve.py` (python 3, nothing to install).
+
+<details>
+<summary>flag</summary>
+
+`BluRange{kRun0s_chUnk_d3fr4gm3nt_c0rr3l4t10n_9a4f2e}`
+
+</details>
 
 ## watch out for
 
@@ -24,7 +28,7 @@ two hex string flags seeded on the disk are fake.
 
 ## notes
 
-my old notes said this was unsolvable without the author's keygen. the reissued image basically leaked it. every mac and crc verifies. base value is 500, scoreboard shows 234 after decay.
+i had this down as unsolvable at first. the reissued image basically leaked the keygen. every mac and crc verifies. base value is 500, scoreboard shows 234 after decay.
 
 ## files
 

@@ -1,23 +1,23 @@
 # The Polyglot's Silence
 
-steganography, not recorded, by Saniya Arshad.
-flag: `BluRange{Z3r0_W1dth_1s_Tricky_St3g0}`
+> a transmission.pdf that wont open anywhere.
 
-## the gist
-
-a transmission.pdf that won't open anywhere.
+`steganography`  ·  `not recorded`  ·  `solved`
 
 ## how i did it
 
-1. it's actually a jpg with a pdf signature.
+1. its actually a jpg with a pdf signature.
 2. the sentence at the end has zero-width chars hidden in it: U+200B is 0, U+200C is 1.
 3. binary to ascii, base64 decode, then rot13.
 
-theres a script: `python solve.py` (python 3, no installs).
+run it: `python solve.py` (python 3, nothing to install).
 
-## notes
+<details>
+<summary>flag</summary>
 
-platform title not recorded.
+`BluRange{Z3r0_W1dth_1s_Tricky_St3g0}`
+
+</details>
 
 ## files
 

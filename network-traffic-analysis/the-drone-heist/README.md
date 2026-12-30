@@ -1,19 +1,23 @@
 # The Drone Heist
 
-network-traffic-analysis, 258 pts, by U5M4N (M. Usman).
-flag: `BluRange{m4vl1nk_wh1sp3r3r}`
+> intercepted drone telemetry, something buried in the control stream.
 
-## the gist
-
-intercepted drone telemetry, something buried in the control stream.
+`network-traffic-analysis`  ·  `258 pts`  ·  `solved`
 
 ## how i did it
 
-1. it's mavlink over udp. read the STATUSTEXT messages.
+1. its mavlink over udp. read the STATUSTEXT messages.
 2. join the parts tagged [1/3] to [3/3].
 3. decode base64, then base32, then rot13.
 
-theres a script: `python solve.py` (python 3, no installs).
+run it: `python solve.py` (python 3, nothing to install).
+
+<details>
+<summary>flag</summary>
+
+`BluRange{m4vl1nk_wh1sp3r3r}`
+
+</details>
 
 ## watch out for
 

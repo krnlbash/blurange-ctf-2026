@@ -1,11 +1,8 @@
 # The Pivot Point
 
-log-analysis, 281 pts, by Muhammad Bin Yousaf.
-flag: `BluRange{3v3nt_c0rr3l4t10n_m4st3r}`
+> windows event log, find the entry point, the account they made, and the persistence.
 
-## the gist
-
-windows event log, find the entry point, the account they made, and the persistence.
+`log-analysis`  ·  `281 pts`  ·  `solved`
 
 ## how i did it
 
@@ -13,7 +10,14 @@ windows event log, find the entry point, the account they made, and the persiste
 2. it makes account svc_updater (4720) at 11:45, then a scheduled task (4698) at 11:57.
 3. base64 decode the suffix of the task name. flag.
 
-theres a script: `python solve.py` (python 3, no installs).
+run it: `python solve.py` (python 3, nothing to install).
+
+<details>
+<summary>flag</summary>
+
+`BluRange{3v3nt_c0rr3l4t10n_m4st3r}`
+
+</details>
 
 ## watch out for
 

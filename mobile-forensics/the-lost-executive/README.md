@@ -1,12 +1,8 @@
 # The Lost Executive
 
-mobile-forensics, 299 pts, by Saniya Arshad.
-flag: `BluRange{37.7749,-122.4194,Microsoft_Reactor_San_Francisco}`
-accepted.
+> phone dump, find the guys last known location. format is BluRange{lat,long,place}.
 
-## the gist
-
-phone dump, find the guy's last known location. format is BluRange{lat,long,place}.
+`mobile-forensics`  ·  `299 pts`  ·  `solved`
 
 ## how i did it
 
@@ -14,11 +10,18 @@ phone dump, find the guy's last known location. format is BluRange{lat,long,plac
 2. gps, wifi, messages and calendar all agree.
 3. the place name needs underscores instead of spaces.
 
-theres a script: `python solve.py` (python 3, no installs).
+run it: `python solve.py` (python 3, nothing to install).
+
+<details>
+<summary>flag</summary>
+
+`BluRange{37.7749,-122.4194,Microsoft_Reactor_San_Francisco}`
+
+</details>
 
 ## notes
 
-the spaced version got rejected, the underscore version got accepted. two of the live files have the *** markers stripped, originals are in reference/author-bundle.
+the spaced version got rejected, the underscore version got accepted. two of the files have the *** markers stripped out.
 
 ## files
 

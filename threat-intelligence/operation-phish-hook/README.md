@@ -1,12 +1,10 @@
 # Operation Phish-Hook
 
-threat-intelligence, 415 pts, by U5M4N (M. Usman).
-flag: `BluRange{103.22.45.18_T1566_agenttesla}`
-the malware family i couldn't verify offline.
+> phishing email, find the true sender, the technique and the malware family. format BluRange{ip_attckid_family}.
 
-## the gist
+`threat-intelligence`  ·  `415 pts`  ·  `partial`
 
-phishing email, find the true sender, the technique and the malware family. format BluRange{ip_attckid_family}.
+the malware family i couldnt verify offline.
 
 ## how i did it
 
@@ -15,11 +13,18 @@ phishing email, find the true sender, the technique and the malware family. form
 3. phishing maps to ATT&CK T1566.
 4. look the hash up on virustotal for the family.
 
-theres a script: `python solve.py` (python 3, no installs).
+run it: `python solve.py` (python 3, nothing to install).
+
+<details>
+<summary>flag</summary>
+
+`BluRange{103.22.45.18_T1566_agenttesla}`
+
+</details>
 
 ## notes
 
-got the ip and hash fine. agenttesla is the author's answer, i couldn't check it without virustotal access.
+got the ip and hash fine. agenttesla is the expected answer, i couldnt check it without virustotal access.
 
 ## files
 

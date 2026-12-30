@@ -1,22 +1,26 @@
 # Samz Traffic
 
-network-traffic-analysis, 299 pts, by SamE3R_Az@m (Sameer Azam).
-flag: `BluRange{d@ta_exf1ltr@t1i0n}`
+> noisy capture, one thing stands out.
 
-## the gist
-
-noisy capture, one thing stands out.
+`network-traffic-analysis`  ·  `299 pts`  ·  `solved`
 
 ## how i did it
 
 1. filter for ftp and read the PASS command.
 2. base92 decode the password.
 
-theres a script: `python solve.py` (python 3, no installs).
+run it: `python solve.py` (python 3, nothing to install).
+
+<details>
+<summary>flag</summary>
+
+`BluRange{d@ta_exf1ltr@t1i0n}`
+
+</details>
 
 ## notes
 
-platform title is Samz Traffic, author bundle called it Covert Channel (folder name). same flag string as the Samz LOGS writeup.
+same flag string as the Samz LOGS writeup, so double check which is which.
 
 ## files
 

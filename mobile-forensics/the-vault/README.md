@@ -1,12 +1,8 @@
 # The Vault
 
-mobile-forensics, 321 pts, by Saniya Arshad.
-flag: `BluRange{4ndr01d_k3y_5h4r1ng_1s_br0k3n}`
-accepted.
+> android app db, encrypted sync payload, key is scattered across a telemetry table.
 
-## the gist
-
-android app db, encrypted sync payload, key is scattered across a telemetry table.
+`mobile-forensics`  ·  `321 pts`  ·  `solved`
 
 ## how i did it
 
@@ -16,7 +12,14 @@ android app db, encrypted sync payload, key is scattered across a telemetry tabl
 4. joined by id: this + isav + erys + ecre = thisisaverysecre, 16 bytes so aes-128.
 5. aes-128-cbc decrypt the payload, strip padding, flag.
 
-theres a script: `python solve.py` (python 3, no installs).
+run it: `python solve.py` (python 3, nothing to install).
+
+<details>
+<summary>flag</summary>
+
+`BluRange{4ndr01d_k3y_5h4r1ng_1s_br0k3n}`
+
+</details>
 
 ## watch out for
 

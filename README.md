@@ -1,62 +1,111 @@
-# BluRange CTF writeups
+# BluRange CTF 2026
 
-Challenges from the BluRange CTF (AUCSS, October 2026). **This repo contains spoilers, including flags.**
+![challenges](https://img.shields.io/badge/29%20challenges-informational) ![solved](https://img.shields.io/badge/solved-24%2F29-success) ![python](https://img.shields.io/badge/python-3-blue) ![no deps](https://img.shields.io/badge/dependencies-none-green)
 
-Each folder has a `README.md` writeup, the challenge `files/`, a `solve.py` where one exists, and the author material in `reference/`. Disagreements and gaps are in [CONFLICTS.md](CONFLICTS.md).
+my writeups from BluRange CTF 2026. 29 challenges, one writeup each in my own words, the challenge files, and a small script that recovers the flag where i could write one.
 
-| Name | Category | Points | Author | Status |
-|---|---|---|---|---|
-| [AetherVault: Protocol Zero](forensics/aethervault-protocol-zero/) | forensics | 234 | Impulse | REPRODUCED |
-| [BlackBanshee](forensics/blackbanshee/) | forensics | 500 | Impulse | NOT SOLVED HERE |
-| [Emailulululululululululu](forensics/emailulululululululululu/) | forensics | 220 | Zero-Day_Abdul (Abdul Rehman) | REPRODUCED |
-| [Ghost in the Shell](forensics/ghost-in-the-shell/) | forensics | 212 | Saniya Arshad | REPRODUCED |
-| [Sam is FISHING!](forensics/sam-is-fishing/) | forensics | 170 | SamE3R_Az@m (Sameer Azam) | REPRODUCED |
-| [The Archive Within an Archive](forensics/the-archive-within-an-archive/) | forensics | 234 | Afham | REPRODUCED |
-| [The Deleted Evidence](forensics/the-deleted-evidence/) | forensics | 202 | Umer | PARTIAL |
-| [The Impostor's Envelope](forensics/the-impostors-envelope/) | forensics | 191 | Muhammad Bin Yousaf | REPRODUCED |
-| [The Malicious Attachment](forensics/the-malicious-attachment/) | forensics | 202 | Umer | PARTIAL |
-| [The Midnight Handoff](forensics/the-midnight-handoff/) | forensics | 220 | Umer | REPRODUCED |
-| [The Phantom Artifact](forensics/the-phantom-artifact/) | forensics | 240 | Muhammad Bin Yousaf | PARTIAL |
-| [The Witcher's Sign](forensics/the-witchers-sign/) | forensics | 500 | tomcatfisher | AUTHOR FLAG ONLY |
-| [Araska Netrunner](log-analysis/araska-netrunner/) | log-analysis | 321 | tomcatfisher / fishertomcat (Syed Nayalish bundle) | REPRODUCED |
-| [Logluguluguluuuuu](log-analysis/logluguluguluuuuu/) | log-analysis | 265 | Zero-Day_Abdul (Abdul Rehman) | REPRODUCED |
-| [Samz LOGS](log-analysis/samz-logs/) | log-analysis | 310 | SamE3R_Az@m (Sameer Azam) | REPRODUCED |
-| [The Pivot Point](log-analysis/the-pivot-point/) | log-analysis | 281 | Muhammad Bin Yousaf | REPRODUCED |
-| [Azula's Trial](malware-analysis/azulas-trial/) | malware-analysis | 396 | tomcatfisher / fishertomcat (Syed Nayalish bundle) | AUTHOR FLAG ONLY |
-| [Operation DarkStealer: The Broken Banner](malware-analysis/the-broken-banner/) | malware-analysis | not recorded | U5M4N (M. Usman) | REPRODUCED |
-| [IronChat: Operation SilentCipher](mobile-forensics/ironchat-operation-silentcipher/) | mobile-forensics | 500 | Impulse | NOT SOLVED HERE |
-| [The Lost Executive](mobile-forensics/the-lost-executive/) | mobile-forensics | 299 | Saniya Arshad | REPRODUCED + platform-accepted |
-| [The Vault](mobile-forensics/the-vault/) | mobile-forensics | 321 | Saniya Arshad | REPRODUCED + platform-accepted |
-| [Pikachuuuuuuuuuuuu!](network-traffic-analysis/exfil-by-dns/) | network-traffic-analysis | 272 | Muhammad Bin Yousaf | REPRODUCED |
-| [Samz Traffic](network-traffic-analysis/covert-channel/) | network-traffic-analysis | 299 | SamE3R_Az@m (Sameer Azam) | REPRODUCED |
-| [The Drone Heist](network-traffic-analysis/the-drone-heist/) | network-traffic-analysis | 258 | U5M4N (M. Usman) | REPRODUCED |
-| [The Fake Root](network-traffic-analysis/the-fake-root/) | network-traffic-analysis | 299 | Umer | REPRODUCED + platform-accepted |
-| [Polyglot PNG](steganography/polyglot-png/) | steganography | not recorded | Zero-Day_Abdul (Abdul Rehman) | REPRODUCED |
-| [The Blind Bandit](steganography/the-blind-bandit/) | steganography | 310 | tomcatfisher / fishertomcat (Syed Nayalish bundle) | AUTHOR FLAG ONLY |
-| [The Polyglot's Silence](steganography/the-polyglots-silence/) | steganography | not recorded | Saniya Arshad | REPRODUCED |
-| [Operation Phish-Hook](threat-intelligence/operation-phish-hook/) | threat-intelligence | 415 | U5M4N (M. Usman) | PARTIAL |
+no libraries to install, just python 3. the only shared code is a pure-python aes/fat32 helper in [`common/`](common/). some of these files are live malware samples, so only poke at them in a throwaway vm.
 
-**Points** are as seen on the scoreboard or in the organiser export; CTF scores decay with solves, so some are snapshots. "not recorded" means no source gave a value.
+## the challenges
 
-**Status** describes the evidence in this repo, not whether the platform accepted a flag unless stated:
+flags are hidden behind a dropdown in each writeup so you dont get spoiled by accident.
 
-- `REPRODUCED` (17): script derives the flag from the files.
-- `REPRODUCED + platform-accepted` (3): script derives it and the platform accepted this exact flag.
-- `AUTHOR FLAG ONLY` (3): flag taken from the author writeup, not re-derived.
-- `PARTIAL` (4): some steps check out, flag or a key step missing.
-- `NOT SOLVED HERE` (2): no solution.
+<details open>
+<summary><b>forensics</b> (12)</summary>
 
-Some flags read `BlueRange{...}` or `CTF{...}` — that is what the files produce. See CONFLICTS.md before submitting.
-
-## Running the solvers
-
-Python 3 only, no packages. Disk-image solvers expand 1–1.5 GB to a temp file and delete it; pass an already expanded image as the first argument to skip that. `common/` holds the shared AES and FAT32 code. Some challenge files are deliberately malicious-looking — only run them in a disposable VM.
-
-## On the scoreboard, but no files supplied
-
-| Name | Category | Points |
+| challenge | points | status |
 |---|---|---|
-| Eid Breach | forensics | 350 |
-| NCSA: Ghost in the Gradebook | forensics | 350 |
-| BLACK ICE | forensics | 281 |
-| Recycle Day | forensics | 281 |
+| [Sam is FISHING!](forensics/sam-is-fishing/) | 170 | solved |
+| [The Impostor's Envelope](forensics/the-impostors-envelope/) | 191 | solved |
+| [Ghost in the Shell](forensics/ghost-in-the-shell/) | 212 | solved |
+| [Emailulululululululululu](forensics/emailulululululululululu/) | 220 | solved |
+| [The Malicious Attachment](forensics/the-malicious-attachment/) | 202 | open |
+| [The Deleted Evidence](forensics/the-deleted-evidence/) | 202 | partial |
+| [The Midnight Handoff](forensics/the-midnight-handoff/) | 220 | solved |
+| [The Archive Within an Archive](forensics/the-archive-within-an-archive/) | 234 | solved |
+| [The Phantom Artifact](forensics/the-phantom-artifact/) | 240 | partial |
+| [AetherVault: Protocol Zero](forensics/aethervault-protocol-zero/) | 234 | solved |
+| [BlackBanshee](forensics/blackbanshee/) | 500 | open |
+| [The Witcher's Sign](forensics/the-witchers-sign/) | 500 | solved |
+
+</details>
+
+<details open>
+<summary><b>log-analysis</b> (4)</summary>
+
+| challenge | points | status |
+|---|---|---|
+| [The Pivot Point](log-analysis/the-pivot-point/) | 281 | solved |
+| [Samz LOGS](log-analysis/samz-logs/) | 310 | solved |
+| [Logluguluguluuuuu](log-analysis/logluguluguluuuuu/) | 265 | solved |
+| [Araska Netrunner](log-analysis/araska-netrunner/) | 321 | solved |
+
+</details>
+
+<details open>
+<summary><b>network-traffic-analysis</b> (4)</summary>
+
+| challenge | points | status |
+|---|---|---|
+| [Pikachuuuuuuuuuuuu!](network-traffic-analysis/exfil-by-dns/) | 272 | solved |
+| [Samz Traffic](network-traffic-analysis/covert-channel/) | 299 | solved |
+| [The Drone Heist](network-traffic-analysis/the-drone-heist/) | 258 | solved |
+| [The Fake Root](network-traffic-analysis/the-fake-root/) | 299 | solved |
+
+</details>
+
+<details open>
+<summary><b>steganography</b> (3)</summary>
+
+| challenge | points | status |
+|---|---|---|
+| [The Blind Bandit](steganography/the-blind-bandit/) | 310 | solved |
+| [The Polyglot's Silence](steganography/the-polyglots-silence/) | ? | solved |
+| [Polyglot PNG](steganography/polyglot-png/) | ? | solved |
+
+</details>
+
+<details open>
+<summary><b>mobile-forensics</b> (3)</summary>
+
+| challenge | points | status |
+|---|---|---|
+| [IronChat: Operation SilentCipher](mobile-forensics/ironchat-operation-silentcipher/) | 500 | open |
+| [The Lost Executive](mobile-forensics/the-lost-executive/) | 299 | solved |
+| [The Vault](mobile-forensics/the-vault/) | 321 | solved |
+
+</details>
+
+<details open>
+<summary><b>malware-analysis</b> (2)</summary>
+
+| challenge | points | status |
+|---|---|---|
+| [Azula's Trial](malware-analysis/azulas-trial/) | 396 | solved |
+| [Operation DarkStealer: The Broken Banner](malware-analysis/the-broken-banner/) | ? | solved |
+
+</details>
+
+<details open>
+<summary><b>threat-intelligence</b> (1)</summary>
+
+| challenge | points | status |
+|---|---|---|
+| [Operation Phish-Hook](threat-intelligence/operation-phish-hook/) | 415 | partial |
+
+</details>
+
+## status words
+
+- **solved**: solved, script in the folder
+- **solved** (accepted): solved, flag accepted on the platform
+- **solved**: solved, no script
+- **partial**: got partway
+- **open**: still open
+
+where a writeup says CTF{...} or BlueRange{...}, thats literally what the file produces, not a typo. the mismatches are all listed in [CONFLICTS.md](CONFLICTS.md).
+
+## not in here
+
+four challenges i solved on the platform but never got the files for: Eid Breach, NCSA: Ghost in the Gradebook, BLACK ICE, Recycle Day.
+

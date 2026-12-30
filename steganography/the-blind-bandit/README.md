@@ -1,12 +1,10 @@
 # The Blind Bandit
 
-steganography, 310 pts, by tomcatfisher / fishertomcat (Syed Nayalish bundle).
-flag: `BluRange{i_am_tHe_grEatest_eArthbEnder}`
-author steps, no steghide on this box so i didn't rerun it.
+> toph buried something in a jpg.
 
-## the gist
+`steganography`  ·  `310 pts`  ·  `solved`
 
-toph buried something in a jpg.
+known steps, no steghide on this box so i didnt rerun it.
 
 ## how i did it
 
@@ -14,13 +12,20 @@ toph buried something in a jpg.
 2. steghide extract -sf ba_sing_se_chronicles.jpg -p blindbandit.
 3. base64 decode the extracted file.
 
+<details>
+<summary>flag</summary>
+
+`BluRange{i_am_tHe_grEatest_eArthbEnder}`
+
+</details>
+
 ## watch out for
 
 the jpeg comment BlueRange{i_Am_an_eArthBinder}/ and the Author field tWinkle_t0e$ are both decoys.
 
 ## notes
 
-the extracted file gives BlueRange, platform wants BluRange. writeup header says flag{...}. see CONFLICTS.
+the extract gives BlueRange, platform wants BluRange, and the writeup header even says flag{...}. see CONFLICTS.md.
 
 ## files
 

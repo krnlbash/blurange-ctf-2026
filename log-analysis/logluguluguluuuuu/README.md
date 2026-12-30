@@ -1,11 +1,8 @@
 # Logluguluguluuuuu
 
-log-analysis, 265 pts, by Zero-Day_Abdul (Abdul Rehman).
-flag: `CTF{apt_hunt3r_thr34t_1nt3l}`
+> web access log. noisy attacker up front, the real one is quiet.
 
-## the gist
-
-web access log. noisy attacker up front, the real one is quiet.
+`log-analysis`  ·  `265 pts`  ·  `solved`
 
 ## how i did it
 
@@ -13,7 +10,14 @@ web access log. noisy attacker up front, the real one is quiet.
 2. 77.83.246.11 then logs in with a key and fires 5 TXT queries at malicious-c2.com.
 3. join the labels in time order and base32 decode.
 
-theres a script: `python solve.py` (python 3, no installs).
+run it: `python solve.py` (python 3, nothing to install).
+
+<details>
+<summary>flag</summary>
+
+`CTF{apt_hunt3r_thr34t_1nt3l}`
+
+</details>
 
 ## watch out for
 
@@ -21,7 +25,7 @@ theres a script: `python solve.py` (python 3, no installs).
 
 ## notes
 
-file gives CTF{...}, platform wanted BluRange. see CONFLICTS.
+file gives CTF{...}, platform wanted BluRange. see CONFLICTS.md.
 
 ## files
 

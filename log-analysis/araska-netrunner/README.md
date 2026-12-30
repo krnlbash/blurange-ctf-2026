@@ -1,11 +1,8 @@
 # Araska Netrunner
 
-log-analysis, 321 pts, by tomcatfisher / fishertomcat (Syed Nayalish bundle).
-flag: `BluRange{r00t_0f_all_3vil}`
+> 4 stage chain. each answer is the xor key for the next locked file. flag is stage 4. read files/CHALLENGE_BRIEF.txt.
 
-## the gist
-
-4 stage chain. each answer is the xor key for the next locked file. flag is stage 4. read files/CHALLENGE_BRIEF.txt.
+`log-analysis`  ·  `321 pts`  ·  `solved`
 
 ## how i did it
 
@@ -15,7 +12,14 @@ flag: `BluRange{r00t_0f_all_3vil}`
 4. stage 3 persistence: the three attack-window frag-id values, gives cr0n_gh0st.
 5. stage 4 privesc: debug_offset (hex), perm_seq (ascii), sudoers ref (base64), gives r00t_0f_all_3vil.
 
-theres a script: `python solve.py` (python 3, no installs).
+run it: `python solve.py` (python 3, nothing to install).
+
+<details>
+<summary>flag</summary>
+
+`BluRange{r00t_0f_all_3vil}`
+
+</details>
 
 ## watch out for
 
@@ -23,7 +27,7 @@ session token s1lv3rh4nd_r0se, judy_A_ins1der, suD0_k1ng, technique T1078, and t
 
 ## notes
 
-platform takes BluRange{...}, BlueRange{...} or just the bare value. bonus flag is the three sys_marker bytes spelling 404. the two .tar.xor files decrypt to plain text, not actual tars.
+platform takes BluRange{...}, BlueRange{...} or just the bare value. the bonus flag is the three sys_marker bytes spelling 404. the two .tar.xor files decrypt to plain text, not actual tars.
 
 ## files
 
