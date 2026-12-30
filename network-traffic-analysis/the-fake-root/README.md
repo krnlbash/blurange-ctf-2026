@@ -1,35 +1,28 @@
 # The Fake Root
 
-| | |
-|---|---|
-| Category | network-traffic-analysis |
-| Points | 299 |
-| Author | Umer |
-| Status | REPRODUCED + platform-accepted |
-| Flag | `BluRange{DE:AD:BE:EF:13:37}` |
+network-traffic-analysis, 299 pts, by Umer.
+flag: `BluRange{DE:AD:BE:EF:13:37}`
+accepted.
 
-## Challenge
+## the gist
 
-The spanning-tree root bridge changed without maintenance. Find the device responsible.
+spanning tree root bridge changed with no maintenance. find who did it.
 
-## Solution
+## how i did it
 
-1. List who claims to be root and with what priority.
-2. In `phantom_root.pcap` (the live file), `DE:AD:BE:EF:13:37` floods 25 priority-0 BPDUs and the other switches then follow it.
+1. parsed the bpdus and listed who claims root and at what priority.
+2. in phantom_root.pcap (the live file), DE:AD:BE:EF:13:37 floods 25 priority-0 bpdus and the rest of the switches start following it.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Traps
+## watch out for
 
-The three legitimate switches each send some priority-0 BPDUs first. In `fake_root.pcap` (author bundle) the attacker is a different MAC.
+the three legit switches each send some priority-0 bpdus first, so don't jump on the first anomaly.
 
-## Notes
+## notes
 
-Accepted form is the bare uppercase MAC: `BluRange{DE:AD:BE:EF:13:37}`. Wrapped forms and the lowercase MAC were rejected. The author bundle writeup describes `fake_root.pcap` (100 packets, `AA:BB:CC:11:22:33`, `CTF{...}`) and does not match the live challenge.
+the accepted answer is just the bare uppercase mac, BluRange{DE:AD:BE:EF:13:37}. wrapped forms and the lowercase mac got rejected. the author bundle's fake_root.pcap is a different older file (AA:BB:CC:11:22:33, CTF prefix) and doesn't match the live one.
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `fake_root.pcap` | 6824 | `f8ce19e3466f33e1981f43dee4de92cf893e524ddc17781c9eee424b6c875954` |
-| `phantom_root.pcap` | 9816 | `98ac9e35783dd3a1ac2b23102fd4d9faf1c2804f11bce22d5e76e1181fcad1b6` |
+`fake_root.pcap`, `phantom_root.pcap`

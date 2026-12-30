@@ -1,32 +1,26 @@
 # Operation Phish-Hook
 
-| | |
-|---|---|
-| Category | threat-intelligence |
-| Points | 415 |
-| Author | U5M4N (M. Usman) |
-| Status | PARTIAL |
-| Flag | `BluRange{103.22.45.18_T1566_agenttesla}` |
+threat-intelligence, 415 pts, by U5M4N (M. Usman).
+flag: `BluRange{103.22.45.18_T1566_agenttesla}`
+the malware family i couldn't verify offline.
 
-## Challenge
+## the gist
 
-Find the true sender, the technique and the malware family. Format: `BluRange{TrueSenderIP_Att&ckID_MalwareFamily}`.
+phishing email, find the true sender, the technique and the malware family. format BluRange{ip_attckid_family}.
 
-## Solution
+## how i did it
 
-1. `X-Originating-IP` gives 103.22.45.18 (the `From` and a private `Received` IP are decoys).
-2. The Base64 text decodes to a download command with a SHA-256.
-3. Phishing is ATT&CK T1566.
-4. Look the hash up on VirusTotal for the family.
+1. X-Originating-IP is 103.22.45.18 (the From and a private Received ip are decoys).
+2. the base64 blob decodes to a download command with a sha256 in it.
+3. phishing maps to ATT&CK T1566.
+4. look the hash up on virustotal for the family.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Notes
+## notes
 
-IP and hash reproduced. `agenttesla` is the author's answer and could not be checked offline; the T1566 sub-technique is not settled by the description.
+got the ip and hash fine. agenttesla is the author's answer, i couldn't check it without virustotal access.
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `intercepted_email.txt` | 977 | `1c0e71f55221705dcbf2a018aa337f7581b150856bd5501be3febdd766f4a515` |
+`intercepted_email.txt`

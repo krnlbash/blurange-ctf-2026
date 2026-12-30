@@ -1,35 +1,28 @@
 # Logluguluguluuuuu
 
-| | |
-|---|---|
-| Category | log-analysis |
-| Points | 265 |
-| Author | Zero-Day_Abdul (Abdul Rehman) |
-| Status | REPRODUCED |
-| Flag | `CTF{apt_hunt3r_thr34t_1nt3l}` |
+log-analysis, 265 pts, by Zero-Day_Abdul (Abdul Rehman).
+flag: `CTF{apt_hunt3r_thr34t_1nt3l}`
 
-## Challenge
+## the gist
 
-A noisy attacker distracts from a quieter one who is leaking data.
+web access log. noisy attacker up front, the real one is quiet.
 
-## Solution
+## how i did it
 
-1. 45.142.212.100 reads an SSH key by URL-encoded path traversal.
-2. 77.83.246.11 then logs in with a key and sends five TXT queries to `malicious-c2.com`.
-3. Join the labels in time order and Base32-decode.
+1. 45.142.212.100 steals an ssh key with url-encoded path traversal.
+2. 77.83.246.11 then logs in with a key and fires 5 TXT queries at malicious-c2.com.
+3. join the labels in time order and base32 decode.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Traps
+## watch out for
 
-91.108.4.55 is the noisy decoy.
+91.108.4.55 is the loud decoy, all 403s.
 
-## Notes
+## notes
 
-Author bundle name: "APT hunter". File produces `CTF{...}`; see CONFLICTS.md.
+file gives CTF{...}, platform wanted BluRange. see CONFLICTS.
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `server_access.log` | 1018573 | `6098c86cb48f97affd71d5ab83b4dfdcc8ce98aa07257cfaac0d9ad56343f41e` |
+`server_access.log`

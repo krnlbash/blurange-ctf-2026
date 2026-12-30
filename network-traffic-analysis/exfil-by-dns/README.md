@@ -1,34 +1,27 @@
 # Pikachuuuuuuuuuuuu!
 
-| | |
-|---|---|
-| Category | network-traffic-analysis |
-| Points | 272 |
-| Author | Muhammad Bin Yousaf |
-| Status | REPRODUCED |
-| Flag | `BluRange{dns_1s_th3_n3w_http}` |
+network-traffic-analysis, 272 pts, by Muhammad Bin Yousaf.
+flag: `BluRange{dns_1s_th3_n3w_http}`
 
-## Challenge
+## the gist
 
-Something was smuggled out in DNS queries among hundreds of normal lookups.
+dns exfil hidden among hundreds of normal lookups.
 
-## Solution
+## how i did it
 
-1. Filter queries to `exfil.c2server.xyz`.
-2. Sort the `NNN-hexdata` labels by number, join the hex and decode.
+1. filter queries to exfil.c2server.xyz.
+2. sort the NNN-hexdata labels by number, join the hex, decode.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Traps
+## watch out for
 
-The Base64-looking labels join to `BluRange{wr0ng_rabbit_h0le}`.
+the base64 looking labels join into BluRange{wr0ng_rabbit_h0le}. decoy.
 
-## Notes
+## notes
 
-Platform title "Pikachuuuuuuuuuuuu!"; author bundle name "Exfil by DNS" (folder slug).
+platform title is Pikachuuuuuuuuuuuu!, author bundle called it Exfil by DNS (that's the folder name).
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `CTF File - capture_bluerange.pcap` | 27460 | `b5a5f239444bc1c2f79e29ecb40af6cdb6e1867b2c2560fb5f55f9d2e7a8f795` |
+`CTF File - capture_bluerange.pcap`

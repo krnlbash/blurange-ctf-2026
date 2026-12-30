@@ -1,37 +1,30 @@
 # The Archive Within an Archive
 
-| | |
-|---|---|
-| Category | forensics |
-| Points | 234 |
-| Author | Afham |
-| Status | REPRODUCED |
-| Flag | `BluRange{d3l3t3d_vhd_n3st3d_c0ld_st0r4g3}` |
+forensics, 234 pts, by Afham.
+flag: `BluRange{d3l3t3d_vhd_n3st3d_c0ld_st0r4g3}`
 
-## Challenge
+## the gist
 
-A retired virtual disk was deleted from an archive volume. Find the one approved release token.
+retired virtual disk got deleted off an archive volume. find the one approved release token.
 
-## Solution
+## how i did it
 
-1. `RESTORE.docx` gives family `ORBIT` and accepts release `742C`.
-2. Recover the deleted `$R44BC2A`, which is `COLDSTORE_742C.vhd`.
-3. Inside it, `RELEASE_ORDER.docx` gives operator `L9` and `CAPSULE_742C.vhd` is a second nested disk.
-4. Recover the deleted `$R1C4D89` from the capsule; its SHA-256 equals `APPROVED_SHA256.txt`.
-5. Decrypt with `ORBIT-742C-L9` (same envelope as The Midnight Handoff).
+1. RESTORE.docx says use family ORBIT, release 742C.
+2. recovered the deleted $R44BC2A, which is COLDSTORE_742C.vhd.
+3. inside it RELEASE_ORDER.docx gives operator L9, and CAPSULE_742C.vhd is another nested disk.
+4. recovered the deleted $R1C4D89 from the capsule. its sha256 matches APPROVED_SHA256.txt.
+5. decrypted it with ORBIT-742C-L9, same envelope as Midnight Handoff.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Traps
+## watch out for
 
-Four fake flags, the superseded 742B disk, and revoked operator code `R2`.
+four fake flags, the superseded 742B disk, and revoked operator code R2.
 
-## Notes
+## notes
 
-Image SHA-256 matches the platform value.
+same sealing scheme as Midnight Handoff. wrote a small fat32 parser since sleuthkit couldn't read the nested vhds.
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `Archive_Within_Archive.img.xz` | 264132 | `ad8664913f728eee8c6108b40433ed01b6c5b62b85792f06b8116015fe2b9a32` |
+`Archive_Within_Archive.img.xz`

@@ -1,32 +1,28 @@
 # The Witcher's Sign
 
-| | |
-|---|---|
-| Category | forensics |
-| Points | 500 |
-| Author | tomcatfisher |
-| Status | AUTHOR FLAG ONLY |
-| Flag | `BluRange{ziREaeL_cUts_t0mc@t}` |
+forensics, 500 pts, by tomcatfisher.
+flag: `BluRange{ziREaeL_cUts_t0mc@t}`
+flag is from the author writeup, i didn't rebuild it (no iso).
 
-## Challenge
+## the gist
 
-Find a hidden medallion in a Kali Linux live image and recover its inscription.
+hidden medallion inside a kali live iso, recover the inscription.
 
-## Solution
+## how i did it
 
-1. Extract `filesystem.squashfs` from the ISO and find the custom tool `hexenwerk`.
-2. Its hidden `--attune` mode derives keys from the media ID, a planted file and an embedded salt.
-3. Reimplement its small VM offline to decrypt both flag halves.
-4. Full walkthrough in `reference/The_Witchers_Sign_Writeup.md`.
+1. pull filesystem.squashfs out of the iso and find the custom tool hexenwerk.
+2. its hidden --attune mode builds keys from the media id, a planted file and an embedded salt.
+3. reimplement its little vm offline to decrypt both flag halves.
+4. full walkthrough is in reference/.
 
-## Traps
+## watch out for
 
-`BluRange{silver_is_not_the_answer}` is the debugger decoy.
+BluRange{silver_is_not_the_answer} is the debugger decoy.
 
-## Notes
+## notes
 
-The ISO was not supplied. The author checklist says the writeup solver was not yet run with constants from the binary.
+the iso was never uploaded. the author's own checklist admits the solver wasn't run end to end with real constants yet.
 
-## Files
+## files
 
-The challenge file was not supplied.
+challenge file wasnt supplied. author material is in reference/.

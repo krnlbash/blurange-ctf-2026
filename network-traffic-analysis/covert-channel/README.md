@@ -1,30 +1,23 @@
 # Samz Traffic
 
-| | |
-|---|---|
-| Category | network-traffic-analysis |
-| Points | 299 |
-| Author | SamE3R_Az@m (Sameer Azam) |
-| Status | REPRODUCED |
-| Flag | `BluRange{d@ta_exf1ltr@t1i0n}` |
+network-traffic-analysis, 299 pts, by SamE3R_Az@m (Sameer Azam).
+flag: `BluRange{d@ta_exf1ltr@t1i0n}`
 
-## Challenge
+## the gist
 
-One detail stands out in noisy network traffic.
+noisy capture, one thing stands out.
 
-## Solution
+## how i did it
 
-1. Filter for FTP and read the `PASS` command.
-2. Decode the password as Base92.
+1. filter for ftp and read the PASS command.
+2. base92 decode the password.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Notes
+## notes
 
-Platform title "Samz Traffic"; author bundle name "Covert Channel" (folder slug). Same flag string as the Samz LOGS writeup.
+platform title is Samz Traffic, author bundle called it Covert Channel (folder name). same flag string as the Samz LOGS writeup.
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `Samz_Traffic.pcap` | 3605 | `e0ef229ab9109d696eff755df5df5619caa34ce8b5b156c1907e8f54e57f8d07` |
+`Samz_Traffic.pcap`

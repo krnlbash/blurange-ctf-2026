@@ -1,30 +1,22 @@
 # The Malicious Attachment
 
-| | |
-|---|---|
-| Category | forensics |
-| Points | 202 |
-| Author | Umer |
-| Status | PARTIAL |
-| Flag | not recorded |
+forensics, 202 pts, by Umer.
+flag: didn't get it.
+i never got the file, so this is from the export only.
 
-## Challenge
+## the gist
 
-An employee received a vendor invoice whose attachment asked for credentials. Identify the infrastructure collecting them.
+invoice email whose attachment asks for creds. find where the creds get sent.
 
-## Solution
+## how i did it
 
-1. The export reports the attachment is HTML disguised as a PDF.
-2. It reports the form posts to `invoice-secure-portal.xyz`.
+1. attachment is html pretending to be a pdf.
+2. its form posts to invoice-secure-portal.xyz, that's the answer.
 
-## Traps
+## watch out for
 
-`bulk-mailer-service.ru` is the sending infrastructure, not the collection host.
+the Received headers point at bulk-mailer-service.ru, that's the sender infra not the collection host.
 
-## Notes
+## notes
 
-`malicious_attachment.eml` was never supplied, so nothing could be checked and no file is in this folder. The accepted flag was not recorded.
-
-## Files
-
-The challenge file was not supplied.
+malicious_attachment.eml was never uploaded so i couldn't check any of this. no flag recorded.

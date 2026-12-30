@@ -1,34 +1,27 @@
 # Polyglot PNG
 
-| | |
-|---|---|
-| Category | steganography |
-| Points | not recorded |
-| Author | Zero-Day_Abdul (Abdul Rehman) |
-| Status | REPRODUCED |
-| Flag | `CTF{p0lygl0t_png_m4st3r}` |
+steganography, not recorded, by Zero-Day_Abdul (Abdul Rehman).
+flag: `CTF{p0lygl0t_png_m4st3r}`
 
-## Challenge
+## the gist
 
-A recovered artifact looks corrupted; the answer is hidden where few think to check.
+corrupted looking png, answer is hidden where nobody looks.
 
-## Solution
+## how i did it
 
-1. Read the PNG chunks; the `zTXt` chunk gives the password `z1pp3d_s3cr3t_k3y`.
-2. A ZIP is appended after `IEND`; extract `secret.txt`.
+1. read the png chunks, the zTXt chunk has the password z1pp3d_s3cr3t_k3y.
+2. there's a zip appended after IEND. pull secret.txt out.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Traps
+## watch out for
 
-The image header has false dimensions and a false CRC.
+the header has fake dimensions and a fake crc to make it look broken.
 
-## Notes
+## notes
 
-Platform title not recorded. The supplied ZIP is not actually encrypted. File produces `CTF{...}`; see CONFLICTS.md.
+platform title not recorded. the zip in the file isn't actually encrypted so you don't even need the password. file gives CTF{...}. see CONFLICTS.
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `evidence.png` | 933 | `99064b31510307dd571179ad5b202d8fb84fb6a965c092defecea358ceb44526` |
+`evidence.png`

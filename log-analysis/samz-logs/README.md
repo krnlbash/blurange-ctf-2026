@@ -1,35 +1,28 @@
 # Samz LOGS
 
-| | |
-|---|---|
-| Category | log-analysis |
-| Points | 310 |
-| Author | SamE3R_Az@m (Sameer Azam) |
-| Status | REPRODUCED |
-| Flag | `BluRange{l0g_@nalys1s}` |
+log-analysis, 310 pts, by SamE3R_Az@m (Sameer Azam).
+flag: `BluRange{l0g_@nalys1s}`
 
-## Challenge
+## the gist
 
-Find the unusual activity hidden among routine log entries.
+evtx file, odd activity hidden in normal logs.
 
-## Solution
+## how i did it
 
-1. Filter Event ID 4625.
-2. One odd account name appears eight times: `6>UdB@;]^hHYbBK?U/L;CjC(VF+"`.
-3. Decode it as Ascii85.
+1. filter event id 4625.
+2. one weird account name shows up 8 times: `6>UdB@;]^hHYbBK?U/L;CjC(VF+"`.
+3. decode it as ascii85.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Traps
+## watch out for
 
-Dozens of random 8-character account names and seven EventSystem events.
+loads of random 8 char account names and some EventSystem noise.
 
-## Notes
+## notes
 
-Author bundle name: "Traces in the Noise".
+author bundle calls it Traces in the Noise. the writeup flag is wrong, the file decodes to l0g_@nalys1s.
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `samz_logs.evtx` | 13701120 | `516d58e565192529edf829cb1e46f0d3362fadf7546e7b33a4633949d6910772` |
+`samz_logs.evtx`

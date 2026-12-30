@@ -1,34 +1,25 @@
 # The Impostor's Envelope
 
-| | |
-|---|---|
-| Category | forensics |
-| Points | 191 |
-| Author | Muhammad Bin Yousaf |
-| Status | REPRODUCED |
-| Flag | `BluRange{sp00f_d3t3ct3d_4l1gnm3nt_f41l}` |
+forensics, 191 pts, by Muhammad Bin Yousaf.
+flag: `BluRange{sp00f_d3t3ct3d_4l1gnm3nt_f41l}`
 
-## Challenge
+## the gist
 
-A CFO received a CEO-spoofing email asking for a $47,500 wire. Work out how it passed DMARC; the flag is in the attachment payload.
+spoofed CEO email asking for a wire. find how it got past DMARC, flag is in the attachment.
 
-## Solution
+## how i did it
 
-1. `email.eml` shows dkim=fail, spf=pass, dmarc=fail, received from 198.51.100.42.
-2. Row 4 of `dmarc_report.xml` has that IP with disposition `none`: SPF aligned on a subdomain under relaxed mode.
-3. In `attachment.txt`, join the `Chr()` values and the literal in `sPayload`.
-4. Base64-decode twice.
+1. email shows dkim fail, spf pass, dmarc fail, sent from 198.51.100.42.
+2. that same ip is row 4 in the dmarc xml, disposition none. spf passed on a subdomain under relaxed alignment, so it slipped through.
+3. in attachment.txt the sPayload line is a bunch of Chr() calls plus a literal string. joined them.
+4. base64 decoded twice and got the flag.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Traps
+## watch out for
 
-The "Vendor Authorization Portal" link in the body is a decoy.
+the Vendor Authorization Portal link in the body goes nowhere. decoy.
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `attachment.txt` | 1145 | `33cc0bf80f96eaa1891c2f88a0b60c778a0bb0ccd0612f14e74517d2f93e2e5a` |
-| `dmarc_report.xml` | 3421 | `576d45726f5bc219dfd068ac4e83d6409488ee2aa8526b5e3898e3a87a87f536` |
-| `email.eml` | 2254 | `b9fc4740c97e24964a14d82771dbf50d485ce21d89b5ea54d5858209cb381d08` |
+`attachment.txt`, `dmarc_report.xml`, `email.eml`

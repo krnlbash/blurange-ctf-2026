@@ -1,32 +1,26 @@
 # IronChat: Operation SilentCipher
 
-| | |
-|---|---|
-| Category | mobile-forensics |
-| Points | 500 |
-| Author | Impulse |
-| Status | NOT SOLVED HERE |
-| Flag | not recorded |
+mobile-forensics, 500 pts, by Impulse.
+flag: didn't get it.
+not solved. carved everything, never cracked the key derivation.
 
-## Challenge
+## the gist
 
-Rebuild the message chain of a custom Android chat app from a userdata image: deleted WAL frames, keystore material, an out-of-order ratchet.
+custom android chat app. rebuild the message chain from a userdata image: deleted wal frames, keystore stuff, out of order ratchet.
 
-## Solution
+## how i did it
 
-1. Carving and structure notes are in `reference/`: eight encrypted records, gesture lock `1-5-9-6-3-2`, audio token `SPECTRO_8D3E`.
-2. No decryption was achieved.
+1. carving notes are in reference/. 8 encrypted records, gesture lock 1-5-9-6-3-2, audio token SPECTRO_8D3E.
+2. several hundred thousand key combos against chacha20/aes/blake2s oracles, all failed.
 
-## Traps
+## watch out for
 
-Both visible hex-string flags are decoys.
+both visible hex string flags are decoys.
 
-## Notes
+## notes
 
-The app library in the image contains only text labels, no code. Image SHA-256 matches the platform value.
+the app's .so in the image is just text labels, no actual code, so the keygen has to be inferred. image sha256 matches the platform value. best untried leads: blake2s with salt/person params, and reversing the ollvm flattened code.
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `userdata.img.xz` | 218208 | `40c72bc07b486cd780ae327f53e9b758bf0bce0781460a9cf7c82a5caf877941` |
+`userdata.img.xz`

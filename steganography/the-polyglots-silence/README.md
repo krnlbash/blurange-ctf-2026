@@ -1,27 +1,24 @@
 # The Polyglot's Silence
 
-| | |
-|---|---|
-| Category | steganography |
-| Points | not recorded |
-| Author | Saniya Arshad |
-| Status | REPRODUCED |
-| Flag | `BluRange{Z3r0_W1dth_1s_Tricky_St3g0}` |
+steganography, not recorded, by Saniya Arshad.
+flag: `BluRange{Z3r0_W1dth_1s_Tricky_St3g0}`
 
-## Challenge
+## the gist
 
-A file named `transmission.pdf` will not open in any reader.
+a transmission.pdf that won't open anywhere.
 
-## Solution
+## how i did it
 
-1. It is a JPEG with a PDF signature.
-2. The sentence at the end hides zero-width characters: U+200B is 0, U+200C is 1.
-3. Convert to ASCII, Base64-decode, then ROT13.
+1. it's actually a jpg with a pdf signature.
+2. the sentence at the end has zero-width chars hidden in it: U+200B is 0, U+200C is 1.
+3. binary to ascii, base64 decode, then rot13.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Files
+## notes
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `transmission.pdf` | 5272 | `013ab329401fc9fe18d72c806b19ca1533eeb59523933674b2a6602b76644296` |
+platform title not recorded.
+
+## files
+
+`transmission.pdf`

@@ -1,31 +1,24 @@
 # The Drone Heist
 
-| | |
-|---|---|
-| Category | network-traffic-analysis |
-| Points | 258 |
-| Author | U5M4N (M. Usman) |
-| Status | REPRODUCED |
-| Flag | `BluRange{m4vl1nk_wh1sp3r3r}` |
+network-traffic-analysis, 258 pts, by U5M4N (M. Usman).
+flag: `BluRange{m4vl1nk_wh1sp3r3r}`
 
-## Challenge
+## the gist
 
-Something is buried in an intercepted drone telemetry feed.
+intercepted drone telemetry, something buried in the control stream.
 
-## Solution
+## how i did it
 
-1. The traffic is MAVLink over UDP; read the STATUSTEXT messages.
-2. Join the parts labelled `[1/3]` to `[3/3]`.
-3. Decode Base64, then Base32, then ROT13.
+1. it's mavlink over udp. read the STATUSTEXT messages.
+2. join the parts tagged [1/3] to [3/3].
+3. decode base64, then base32, then rot13.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Traps
+## watch out for
 
-`BluRange{u_got_tricked_l00k_d33per}`.
+BluRange{u_got_tricked_l00k_d33per} sits in one packet. decoy.
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `intercepted.pcap` | 5489 | `c3a516e65b6e6435d367022d5184b4398b8d038dbc2e015d1bb40f64d4ab4158` |
+`intercepted.pcap`

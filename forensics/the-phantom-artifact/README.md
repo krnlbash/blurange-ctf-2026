@@ -1,34 +1,28 @@
 # The Phantom Artifact
 
-| | |
-|---|---|
-| Category | forensics |
-| Points | 240 |
-| Author | Muhammad Bin Yousaf |
-| Status | PARTIAL |
-| Flag | not recorded |
+forensics, 240 pts, by Muhammad Bin Yousaf.
+flag: didn't get it.
+the stored flag is damaged, so i'm not submitting a guess.
 
-## Challenge
+## the gist
 
-An insider concealed data in place on a workstation disk image. Extract it.
+ntfs image, data hidden in place not deleted.
 
-## Solution
+## how i did it
 
-1. The NTFS volume has an alternate data stream `syslog.txt:secret.dat`.
-2. Reverse its text and Base64-decode it.
+1. found an alternate data stream, syslog.txt:secret.dat.
+2. reversed the text and base64 decoded it.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Traps
+## watch out for
 
-`backup_archive.dat` is ~1 GB of zeros.
+backup_archive.dat is ~1gb of zeros, ignore it.
 
-## Notes
+## notes
 
-The stored text decodes to `BluRange{P4rt_1\xd2 4d5_1n_7h3_h1dnt}`: two bytes are damaged. The accepted flag was not recorded and is not guessed here. Image SHA-256 matches the platform value.
+it decodes to BluRange{P4rt_1\xd2 4d5_1n_7h3_h1dnt}. two bytes are corrupt so the real flag isn't clean. not guessing it here. image sha256 matches the platform value.
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `Challenge1_DeadDrop.vhd.xz` | 287812 | `88f604af80e9bad1c36b718b380af1bb1ce6cabf281bac7ffea455b64719c10b` |
+`Challenge1_DeadDrop.vhd.xz`

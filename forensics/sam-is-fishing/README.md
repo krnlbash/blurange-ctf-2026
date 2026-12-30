@@ -1,35 +1,28 @@
 # Sam is FISHING!
 
-| | |
-|---|---|
-| Category | forensics |
-| Points | 170 |
-| Author | SamE3R_Az@m (Sameer Azam) |
-| Status | REPRODUCED |
-| Flag | `BluRange{do_n0t_clic1k_m@lic10us_ema1l5}` |
+forensics, 170 pts, by SamE3R_Az@m (Sameer Azam).
+flag: `BluRange{do_n0t_clic1k_m@lic10us_ema1l5}`
 
-## Challenge
+## the gist
 
-A suspicious email sample hides information in its contents and structure.
+phishing email, the flag is hidden in the link.
 
-## Solution
+## how i did it
 
-1. Take the `session=` value from the link in the email.
-2. Base64-decode it.
-3. Base45-decode the result.
+1. opened the .txt, grabbed the session= value from the url.
+2. base64 decoded it. got more junk, not the flag.
+3. ran that through base45 and out came the flag.
 
-Run `python solve.py` (Python 3, no packages).
+theres a script: `python solve.py` (python 3, no installs).
 
-## Traps
+## watch out for
 
-The `token=` parameter decodes to `}This is not the flag}`.
+the token= value decodes to `}This is not the flag}`. ignore it.
 
-## Notes
+## notes
 
-Author bundle name: "Signal Among Static"; file `Incident_Report.txt`, byte-identical.
+author bundle calls this one Signal Among Static, same file.
 
-## Files
+## files
 
-| File | Bytes | SHA-256 |
-|---|---|---|
-| `Samz_PHISH.txt` | 752 | `19b458595374f0f03fe8b08aae84b0fdd8c0949822cb5c02108bef9e52c5d03f` |
+`Samz_PHISH.txt`
